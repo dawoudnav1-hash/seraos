@@ -66,7 +66,9 @@ describe('normalizeAccounts', () => {
     expect(accounts[1]!.contacts.map((c) => c.id)).toEqual(['account-3--contact-0', 'c1']);
     expect(accounts[1]!.signalScore).toBe(4);
     expect(accounts[1]!.type).toBe('internal');
-    expect(warnings.length).toBe(3);
+    expect(warnings).toHaveLength(4);
+    expect(warnings.some((w) => /have no rating/.test(w))).toBe(true);
+    expect(warnings.some((w) => /duplicate account/.test(w))).toBe(true);
   });
   it('keeps the optional research fields and drops malformed ones', () => {
     const { accounts } = normalizeAccounts([

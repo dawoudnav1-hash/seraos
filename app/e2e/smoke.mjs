@@ -413,6 +413,50 @@ async function main() {
     await gotoView('settings');
     check(((await page.getByTestId('generated-at').textContent()) ?? '').length > 0, 'Generated-at timestamp shown');
 
+    step('Outreach — queues, drafts, research, copy');
+    await context.grantPermissions(['clipboard-read', 'clipboard-write'], { origin: BASE.replace(/\/$/, '') });
+    await gotoView('outreach');
+    for (const q of ['followUp', 'first']) {
+      await page.getByTestId(`queue-tab-${q}`).click();
+      const n = intOf(await page.getByTestId(`queue-tab-count-${q}`).textContent());
+      const rows = await page.getByTestId('queue-row').count();
+      check(n > 0 && rows === n, `Queue "${q}": tab count ${n} = rendered rows ${rows}`);
+    }
+    await page.getByTestId('queue-tab-first').click();
+    const researched = page.locator('[data-testid=queue-row]:has([data-testid=row-research])').first();
+    if (await researched.count()) {
+      await researched.click();
+      await page.getByTestId('composer').waitFor();
+      const subj = await page.getByTestId('composer-subject').inputValue();
+      const body = await page.getByTestId('composer-body').inputValue();
+      check(subj.length > 0 && /Best,\nDawoud\nVert \| https:\/\/vertfinance\.tech\s*$/.test(body), 'Researched row opens with a ready draft ending in the sign-off');
+      check((await page.getByTestId('fact-chip').count()) >= 2, 'Draft shows at least 2 cited facts');
+      await page.getByTestId('composer-research').click();
+      await page.getByTestId('research-panel').waitFor();
+      const claims = await page.getByTestId('research-claim').count();
+      const links = await page.locator('[data-testid=research-sources] a[href^="http"]').count();
+      check(claims >= 6 && links >= 2, `Research panel shows ${claims} claims and ${links} source links`);
+      await page.keyboard.press('Escape');
+      check(!(await page.getByTestId('research-panel').isVisible().catch(() => false)), 'Esc closes the research panel');
+      const edited = body.replace('Best,', 'Thanks again.\n\nBest,');
+      await page.getByTestId('composer-body').fill(edited);
+      await page.reload();
+      await page.getByTestId('composer').waitFor({ timeout: 5000 }).catch(() => {});
+      if (!(await page.getByTestId('composer').count())) {
+        await page.getByTestId('queue-tab-first').click();
+        await page.locator('[data-testid=queue-row]:has([data-testid=row-research])').first().click();
+      }
+      check((await page.getByTestId('composer-body').inputValue()) === edited, 'Edited draft persists after reload');
+      await page.getByTestId('reset-draft').click();
+      check((await page.getByTestId('composer-body').inputValue()) === body, 'Reset restores the research draft');
+      await page.getByTestId('copy-email').click();
+      const clip = await page.evaluate(() => navigator.clipboard.readText());
+      check(clip.startsWith('To: ') && clip.includes(subj), 'Copy email puts To/Subject/Body on the clipboard');
+    } else {
+      console.log('  (no researched first-touch row — research steps skipped)');
+    }
+    check((await page.getByTestId('send-confirm').count()) === 0, 'Nothing is sent without opening the confirmation dialog');
+
     check(consoleErrors.length === 0, `No console errors${consoleErrors.length ? ':\n    ' + consoleErrors.join('\n    ') : ''}`);
   } catch (err) {
     failures++;

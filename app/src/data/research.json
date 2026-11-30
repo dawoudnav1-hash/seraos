@@ -2061,6 +2061,257 @@
    }
   }
  },
+ "applyflow": {
+  "accountId": "applyflow",
+  "accountName": "Applyflow",
+  "status": "complete",
+  "researchedAt": "2026-11-26",
+  "summary": "Applyflow is a Sydney-headquartered SaaS company building recruitment websites, career sites and job boards, with 200+ clients and presence in the UK and US. It was bought out of its listed parent by the acting CEO in May 2024 and announced a three-year Qantas Group partnership in Jan 2026. Head of Finance Sandie Royle describes herself as the only person in the finance team, responsible for everything from cashflow and month-end to invoicing and debt collection across three countries.",
+  "sources": [
+   {
+    "id": "S1",
+    "url": "https://www.applyflow.com/contact-us/",
+    "title": "Contact Applyflow | Book a Demo or Get Support",
+    "type": "website",
+    "publisher": "Applyflow",
+    "date": null
+   },
+   {
+    "id": "S2",
+    "url": "https://linkedin.com/in/sandie-royle-35647225",
+    "title": "Sandie Royle - LinkedIn",
+    "type": "linkedin",
+    "publisher": "LinkedIn",
+    "date": "2026-10-25"
+   },
+   {
+    "id": "S3",
+    "url": "https://www.linkedin.com/posts/applyflow-tech_applyflow-qantasgroup-corporatecareersites-activity-7422737822236921856-Aw1W",
+    "title": "Applyflow post: partnership with the Qantas Group",
+    "type": "linkedin",
+    "publisher": "LinkedIn",
+    "date": "2026-01-29"
+   },
+   {
+    "id": "S4",
+    "url": "https://www.linkedin.com/posts/applyflow-tech_applyflow-leadership-newhire-activity-7413676275141345280-Elkk",
+    "title": "Applyflow post: welcoming Kris Clelland as Chief Revenue Officer",
+    "type": "linkedin",
+    "publisher": "LinkedIn",
+    "date": "2026-01-04"
+   },
+   {
+    "id": "S5",
+    "url": "https://applyflow.com",
+    "title": "Applyflow | Recruitment Websites, Career Sites & Job Board Solutions",
+    "type": "website",
+    "publisher": "Applyflow",
+    "date": null
+   }
+  ],
+  "claims": [
+   {
+    "id": "C1",
+    "text": "Applyflow's APAC headquarters is 526/368 Sussex Street, Sydney NSW 2000.",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "526/368 Sussex Street Sydney NSW Australia 2000",
+    "date": "2026-11",
+    "category": "identity",
+    "confidence": "high"
+   },
+   {
+    "id": "C2",
+    "text": "Sandie Royle is Head of Finance at Applyflow (current, since Jul 2023).",
+    "sourceIds": [
+     "S2"
+    ],
+    "quote": "Head of Finance - Applyflow (Current)",
+    "date": "2026-10",
+    "category": "identity",
+    "confidence": "high"
+   },
+   {
+    "id": "C3",
+    "text": "Sandie says she is the only person in the finance team and responsible for everything.",
+    "sourceIds": [
+     "S2"
+    ],
+    "quote": "I am the only person in the finance team and so am responsible for everything",
+    "date": "2026-10",
+    "category": "person",
+    "confidence": "high"
+   },
+   {
+    "id": "C4",
+    "text": "Her duties include invoicing and collecting debts from customers in three countries.",
+    "sourceIds": [
+     "S2"
+    ],
+    "quote": "bookkeeping (including invoicing and the collection of debts from customers in 3 countries)",
+    "date": "2026-10",
+    "category": "pain",
+    "confidence": "high"
+   },
+   {
+    "id": "C5",
+    "text": "Sandie queried the accounting policy and tax treatment of deferred revenue at Applyflow.",
+    "sourceIds": [
+     "S2"
+    ],
+    "quote": "I also successfully queried the accounting policy and tax treatment of deferred revenue.",
+    "date": "2026-10",
+    "category": "person",
+    "confidence": "high"
+   },
+   {
+    "id": "C6",
+    "text": "Sandie lists significant experience with Xero, FinancialForce, Microsoft AX, JCurve and MYOB.",
+    "sourceIds": [
+     "S2"
+    ],
+    "quote": "Significant experience with Xero, FinancialForce, Microsoft AX, JCurve, MYOB",
+    "date": "2026-10",
+    "category": "tech",
+    "confidence": "high"
+   },
+   {
+    "id": "C7",
+    "text": "The three trading entities (Australia, UK, USA) were bought out by the Acting CEO in May 2024.",
+    "sourceIds": [
+     "S2"
+    ],
+    "quote": "were subject to a buy-out by the Acting CEO",
+    "date": "2024-05",
+    "category": "news",
+    "confidence": "high"
+   },
+   {
+    "id": "C8",
+    "text": "Applyflow announced a three-year partnership with the Qantas Group in Jan 2026 to redesign the Qantas and Jetstar careers sites.",
+    "sourceIds": [
+     "S3"
+    ],
+    "quote": "a brand new three-year partnership between Applyflow and the Qantas Group",
+    "date": "2026-01",
+    "category": "news",
+    "confidence": "high"
+   },
+   {
+    "id": "C9",
+    "text": "Applyflow welcomed Kris Clelland as Chief Revenue Officer in Jan 2026.",
+    "sourceIds": [
+     "S4"
+    ],
+    "quote": "We’re excited to welcome Kris Clelland to the team as our new Chief Revenue Officer.",
+    "date": "2026-01",
+    "category": "hiring",
+    "confidence": "high"
+   },
+   {
+    "id": "C10",
+    "text": "Applyflow's group has over 200 SaaS clients; its job board product offers flexible monetisation options.",
+    "sourceIds": [
+     "S2",
+     "S5"
+    ],
+    "quote": "flexible monetisation options",
+    "date": "2026-11",
+    "category": "clients",
+    "confidence": "high"
+   }
+  ],
+  "people": [
+   {
+    "name": "Sandie Royle",
+    "title": "Head of Finance",
+    "contactId": "applyflow--sandie-royle",
+    "linkedin": "https://linkedin.com/in/sandie-royle-35647225",
+    "claimIds": [
+     "C2",
+     "C3",
+     "C4",
+     "C5",
+     "C6"
+    ]
+   }
+  ],
+  "hooks": [
+   {
+    "text": "Sandie is the only finance person running a three-country close: bank and payment matching is capacity she does not have.",
+    "claimIds": [
+     "C3",
+     "C4"
+    ]
+   },
+   {
+    "text": "Job board monetisation and deferred revenue: subscription/package income to reconcile.",
+    "claimIds": [
+     "C10",
+     "C5"
+    ]
+   },
+   {
+    "text": "New CRO and the Qantas Group partnership point to revenue growth that adds transaction volume.",
+    "claimIds": [
+     "C8",
+     "C9"
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "text": "Sandie moved to part-time in July 2024 due to workload (public LinkedIn); handle sensitively and do not mention. Post-buyout owner-operator may be cost-sensitive.",
+    "claimIds": [
+     "C3"
+    ]
+   }
+  ],
+  "gaps": [
+   "No public posts by Sandie beyond comments; current accounting system not confirmed (Xero likely from her skills); payment processor (Stripe) not confirmed from public sources."
+  ],
+  "searches": [
+   {
+    "query": "Applyflow Sandie Royle Head of Finance recruitment software Sydney",
+    "results": 10
+   },
+   {
+    "query": "Sandie Royle LinkedIn and applyflow.com fetch",
+    "results": 2
+   }
+  ],
+  "drafts": {
+   "first": {
+    "contactId": "applyflow--sandie-royle",
+    "subject": "Month-end across three countries at Applyflow",
+    "body": "Hi Sandie, your LinkedIn says you're the only person in the finance team, covering everything from cashflow to invoicing and collecting debts in three countries. That is a lot to carry alongside new work like the Qantas Group partnership. I'm building Vert, which reconciles and cash codes in minutes with a traceable audit trail rather than guesses. If bank and payment matching is what eats your month-end, how long does it take you at the moment?\n\nBest,\nDawoud\nVert | https://vertfinance.tech",
+    "claimIds": [
+     "C3",
+     "C4",
+     "C8"
+    ]
+   },
+   "followUp": {
+    "contactId": "applyflow--sandie-royle",
+    "subject": "Re: Month-end across three countries at Applyflow",
+    "body": "Hi Sandie, following up on my note. Applyflow's job boards offer flexible monetisation, and you've queried the tax treatment of deferred revenue, so I imagine package income takes care to reconcile. Vert matches payments to ledger entries and flags exceptions with a full audit trail. Would a 10 min walkthrough be useful?\n\nBest,\nDawoud\nVert | https://vertfinance.tech",
+    "claimIds": [
+     "C10",
+     "C5"
+    ]
+   },
+   "followUp2": {
+    "contactId": "applyflow--sandie-royle",
+    "subject": "Re: Month-end across three countries at Applyflow",
+    "body": "Hi Sandie, last note. With Kris joining as Chief Revenue Officer to grow revenue, more invoices and payments will likely flow through your close. Vert takes reconciliation off your plate without adding headcount. Worth a quick look?\n\nBest,\nDawoud\nVert | https://vertfinance.tech",
+    "claimIds": [
+     "C9",
+     "C3"
+    ]
+   }
+  }
+ },
  "armada-accountants-advisors": {
   "accountId": "armada-accountants-advisors",
   "accountName": "Armada Accountants & Advisors",
@@ -3404,6 +3655,274 @@
    }
   }
  },
+ "bishop-collins-chartered-accountants": {
+  "accountId": "bishop-collins-chartered-accountants",
+  "accountName": "Bishop Collins Chartered Accountants",
+  "status": "complete",
+  "researchedAt": "2026-11-27",
+  "summary": "Bishop Collins is a Central Coast (Tuggerah) chartered accounting and audit firm of over 30 staff per its site, with offices in Sydney and Crows Nest. Director Phillip Keenan focuses on property investment and development. The firm sells Xero bookkeeping, cloud migration and outsourced CFO services alongside audit and SMSF work.",
+  "sources": [
+   {
+    "id": "S1",
+    "url": "https://www.bishopcollins.com.au/",
+    "title": "Chartered Accountants Sydney | Bishop Collins Accountants",
+    "type": "website",
+    "publisher": "Bishop Collins",
+    "date": null
+   },
+   {
+    "id": "S2",
+    "url": "https://www.bishopcollins.com.au/team-member/phillip-keenan/",
+    "title": "Phillip Keenan | Bishop Collins",
+    "type": "website",
+    "publisher": "Bishop Collins",
+    "date": null
+   },
+   {
+    "id": "S3",
+    "url": "https://linkedin.com/in/phillip-keenan-55295047",
+    "title": "Phillip Keenan - Director at Bishop Collins",
+    "type": "linkedin",
+    "publisher": "LinkedIn",
+    "date": "2026-10-27"
+   },
+   {
+    "id": "S4",
+    "url": "https://www.bishopcollins.com.au/bookkeeping-services/",
+    "title": "Bookkeeping Services in Sydney | Bishop Collins Accountants",
+    "type": "website",
+    "publisher": "Bishop Collins",
+    "date": null
+   },
+   {
+    "id": "S5",
+    "url": "https://www.bishopcollins.com.au/sydney/bookkeeping-services/",
+    "title": "Bookkeeping Services Sydney | Bishop Collins",
+    "type": "website",
+    "publisher": "Bishop Collins",
+    "date": null
+   },
+   {
+    "id": "S6",
+    "url": "https://www.bishopcollins.com.au/media/",
+    "title": "Accounting & Financial News | Bishop Collins",
+    "type": "blog",
+    "publisher": "Bishop Collins",
+    "date": null
+   },
+   {
+    "id": "S7",
+    "url": "https://au.linkedin.com/company/bishop-collins-accountants",
+    "title": "Bishop Collins Chartered Accountants | LinkedIn",
+    "type": "linkedin",
+    "publisher": "LinkedIn",
+    "date": "2026-09-01"
+   }
+  ],
+  "claims": [
+   {
+    "id": "C1",
+    "text": "Bishop Collins is a Central Coast NSW firm (Tuggerah head office) servicing from Sydney to Newcastle.",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "Central Coast Accountants, servicing from Sydney to Newcastle",
+    "date": "2026",
+    "category": "identity",
+    "confidence": "high"
+   },
+   {
+    "id": "C2",
+    "text": "Phillip Keenan is a Director at Bishop Collins (promoted to Director in 2017) per LinkedIn.",
+    "sourceIds": [
+     "S3"
+    ],
+    "quote": "Director at Bishop Collins",
+    "date": "2026-10",
+    "category": "identity",
+    "confidence": "high"
+   },
+   {
+    "id": "C3",
+    "text": "Phillip's bio says his passion is property investment and development advice for clients.",
+    "sourceIds": [
+     "S2"
+    ],
+    "quote": "advise clients in the areas he is most passionate about – Property Investment and Development.",
+    "date": "2026",
+    "category": "person",
+    "confidence": "high"
+   },
+   {
+    "id": "C4",
+    "text": "Bishop Collins says it has a team of over 30 accountants and auditors.",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "Bishop Collins Accountants has a team of over 30 professional accountants and auditors.",
+    "date": "2026",
+    "category": "firm",
+    "confidence": "medium"
+   },
+   {
+    "id": "C5",
+    "text": "Bishop Collins' monthly bookkeeping service covers reconciliation through to reports.",
+    "sourceIds": [
+     "S5"
+    ],
+    "quote": "From reconciliation to reports, nothing is left to guesswork.",
+    "date": "2026",
+    "category": "services",
+    "confidence": "high"
+   },
+   {
+    "id": "C6",
+    "text": "The firm describes itself as Xero experts offering Xero bookkeeping.",
+    "sourceIds": [
+     "S4"
+    ],
+    "quote": "We’re Xero experts and here to help you grow your business.",
+    "date": "2026",
+    "category": "tech",
+    "confidence": "high"
+   },
+   {
+    "id": "C7",
+    "text": "Its blog includes articles on part-time CFO services and what monthly bookkeeping includes.",
+    "sourceIds": [
+     "S6"
+    ],
+    "quote": "Part-Time CFO Services: Expert Leadership Without the Full-Time Price",
+    "date": "2025-05",
+    "category": "content",
+    "confidence": "high"
+   },
+   {
+    "id": "C8",
+    "text": "Bishop Collins lists outsourced CFO and bookkeeping (including migration to cloud accounting) among its business services.",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "Bookkeeping (including migration to cloud accounting)",
+    "date": "2026",
+    "category": "services",
+    "confidence": "high"
+   },
+   {
+    "id": "C9",
+    "text": "The firm's LinkedIn page posted in September 2026 on SMSF property strategies for high income earners.",
+    "sourceIds": [
+     "S7"
+    ],
+    "quote": "With Recent Changes, Should You Use Super To Buy Property? SMSF Property Strategies for High Income Earners",
+    "date": "2026-09",
+    "category": "content",
+    "confidence": "high"
+   },
+   {
+    "id": "C10",
+    "text": "Its audit team specialises in registered clubs, not-for-profit and aged care.",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "Audit and Assurance services are industry specialists in Registered Clubs, Not For Profit and Aged Care.",
+    "date": "2026",
+    "category": "firm",
+    "confidence": "high"
+   }
+  ],
+  "people": [
+   {
+    "name": "Phillip Keenan",
+    "title": "Director",
+    "contactId": "bishop-collins-chartered-accountants--phillip-keenan",
+    "linkedin": "https://linkedin.com/in/phillip-keenan-55295047",
+    "claimIds": [
+     "C2",
+     "C3"
+    ]
+   },
+   {
+    "name": "Johan Van Der Westhuizen",
+    "title": "Audit Director",
+    "contactId": "bishop-collins-chartered-accountants--johan-van-der-westhuizen",
+    "linkedin": "https://www.linkedin.com/in/johan-van-der-westhuizen-3b133317",
+    "claimIds": []
+   }
+  ],
+  "hooks": [
+   {
+    "text": "Bookkeeping, Xero and outsourced CFO clients mean monthly reconciliations ahead of advice.",
+    "claimIds": [
+     "C5",
+     "C6",
+     "C8"
+    ]
+   },
+   {
+    "text": "Phillip's focus on property investment and development suggests multi-entity clients with many accounts to reconcile (inference).",
+    "claimIds": [
+     "C3"
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "text": "Headcount differs by source (30+ on site; LinkedIn lists 17); audit/tax-heavy firm so bookkeeping may be a minority of work.",
+    "claimIds": [
+     "C4",
+     "C10"
+    ]
+   },
+   {
+    "text": "Johan Van Der Westhuizen (Audit Director, primary in records) not on the public team list reviewed.",
+    "claimIds": [
+     "C2"
+    ]
+   }
+  ],
+  "gaps": [
+   "No job ads, podcasts or posts by Phillip personally found.",
+   "Xero partner tier not confirmed.",
+   "Contact page not fetched; Tuggerah head office address varies between pages."
+  ],
+  "searches": [
+   {
+    "query": "Bishop Collins Chartered Accountants Tuggerah Central Coast Phillip Keenan",
+    "results": 8
+   },
+   {
+    "query": "fetch bishopcollins.com.au home",
+    "results": 1
+   },
+   {
+    "query": "Bishop Collins Accountants Central Coast news / job / Xero",
+    "results": 6
+   }
+  ],
+  "drafts": {
+   "first": null,
+   "followUp": {
+    "contactId": "bishop-collins-chartered-accountants--phillip-keenan",
+    "subject": "Re: Idea for Bishop Collins",
+    "body": "Hi Phillip,\n\nFollowing up on my note earlier this week. Your site says monthly bookkeeping runs from reconciliation to reports, and your team has written on part-time CFO services. Those clients' reconciliations land on your team every month, ahead of the advice. Vert cuts that from hours to minutes with a trace behind every match. How much of your bookkeeping team's month goes on reconciling?\n\nBest,\nDawoud\nVert | https://vertfinance.tech",
+    "claimIds": [
+     "C5",
+     "C7",
+     "C6"
+    ]
+   },
+   "followUp2": {
+    "contactId": "bishop-collins-chartered-accountants--phillip-keenan",
+    "subject": "Re: Idea for Bishop Collins",
+    "body": "Hi Phillip,\n\nLast note from me. Property investment and development is where your bio says you are most passionate, which I'd guess means many accounts and entities to reconcile. If that is right, a 10 minute look at Vert could be worth it. Otherwise I'll leave it there.\n\nBest,\nDawoud\nVert | https://vertfinance.tech",
+    "claimIds": [
+     "C3",
+     "C5"
+    ]
+   }
+  }
+ },
  "bloom-money": {
   "accountId": "bloom-money",
   "accountName": "BLOOM money.",
@@ -3988,6 +4507,244 @@
    }
   },
   "researchedAt": "2026-11-26"
+ },
+ "boody": {
+  "accountId": "boody",
+  "accountName": "Boody",
+  "status": "complete",
+  "summary": "Boody is a Sydney bamboo apparel brand selling D2C, wholesale and marketplace across Australia, New Zealand, the US, UK and Europe. Carolyn Beagley joined as CFO in March 2026 from Accent Group, and the business consolidated onto a NetSuite ERP (via Annexa) after earlier Odoo, Xero and QuickBooks setups.",
+  "sources": [
+   {
+    "id": "S1",
+    "url": "https://linkedin.com/in/carolyn-beagley-1b79013b",
+    "title": "Carolyn Beagley profile",
+    "type": "linkedin",
+    "publisher": "LinkedIn",
+    "date": "2026-11-01"
+   },
+   {
+    "id": "S2",
+    "url": "https://linkedin.com/company/boody",
+    "title": "Boody company page",
+    "type": "linkedin",
+    "publisher": "LinkedIn",
+    "date": null
+   },
+   {
+    "id": "S3",
+    "url": "https://www.linkedin.com/posts/shaungreenblo_chief-financial-officer-cfo-activity-7373570049133096960-9pPM",
+    "title": "Shaun Greenblo: We're hiring a CFO",
+    "type": "linkedin",
+    "publisher": "LinkedIn",
+    "date": "2025-09-16"
+   },
+   {
+    "id": "S4",
+    "url": "https://annexa.com.au/case-study/boody-finds-the-comfiest-fit-for-scaling-across-regions-and-channels/",
+    "title": "Boody NetSuite case study",
+    "type": "other",
+    "publisher": "Annexa",
+    "date": "2026-04-20"
+   }
+  ],
+  "claims": [
+   {
+    "id": "C1",
+    "text": "Carolyn Beagley is CFO of Boody, in the role since March 2026.",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "CFO - Boody (Current)",
+    "date": "2026-11",
+    "category": "identity",
+    "confidence": "high"
+   },
+   {
+    "id": "C2",
+    "text": "Boody is headquartered in Sydney with a presence in the United States.",
+    "sourceIds": [
+     "S2"
+    ],
+    "quote": "Headquarters: Sydney, Australia",
+    "date": null,
+    "category": "identity",
+    "confidence": "high"
+   },
+   {
+    "id": "C3",
+    "text": "Before Boody, Carolyn was Head of Finance & Commercial at Accent Group (Oct 2022 to Mar 2026).",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "Head of Finance & Commercial (ALS)",
+    "date": null,
+    "category": "person",
+    "confidence": "high"
+   },
+   {
+    "id": "C4",
+    "text": "Co-CEO Shaun Greenblo's CFO search post described a profitable, scaling global brand and sought someone to own the numbers end to end.",
+    "sourceIds": [
+     "S3"
+    ],
+    "quote": "Own the numbers end-to-end",
+    "date": "2025-09",
+    "category": "hiring",
+    "confidence": "high"
+   },
+   {
+    "id": "C5",
+    "text": "Boody implemented NetSuite as its global ERP with Celigo connecting three Shopify stores and global fulfilment partners.",
+    "sourceIds": [
+     "S4"
+    ],
+    "quote": "NetSuite was implemented as the global ERP backbone, with Celigo enabling a new, scalable integration architecture",
+    "date": "2026-04",
+    "category": "news",
+    "confidence": "high"
+   },
+   {
+    "id": "C6",
+    "text": "Boody sells D2C, B2B, wholesale and marketplace across Australia, New Zealand, US, UK and Europe.",
+    "sourceIds": [
+     "S4"
+    ],
+    "quote": "Boody supports direct-to-consumer, B2B, wholesale and marketplace channels across Australia, New Zealand, US, UK and Europe.",
+    "date": "2026-04",
+    "category": "news",
+    "confidence": "high"
+   },
+   {
+    "id": "C7",
+    "text": "A Boody leader said the business sees a huge spike in volume during Black Friday.",
+    "sourceIds": [
+     "S4"
+    ],
+    "quote": "We already do a high volume, but we see a huge spike during the Black Friday period.",
+    "date": "2026-04",
+    "category": "news",
+    "confidence": "high"
+   },
+   {
+    "id": "C8",
+    "text": "Boody uses SPS Commerce for EDI across six global retailers and NuOrder as its B2B wholesale portal.",
+    "sourceIds": [
+     "S4"
+    ],
+    "quote": "SPS Commerce for EDI across six global retailers and NuOrder as the B2B wholesale portal",
+    "date": "2026-04",
+    "category": "news",
+    "confidence": "high"
+   },
+   {
+    "id": "C9",
+    "text": "The systems replaced by NetSuite included Odoo, Xero, QuickBooks (UK) and a US ERP.",
+    "sourceIds": [
+     "S4"
+    ],
+    "quote": "System replaced:",
+    "date": "2026-04",
+    "category": "tech",
+    "confidence": "medium"
+   }
+  ],
+  "people": [
+   {
+    "name": "Carolyn Beagley",
+    "title": "CFO",
+    "contactId": "boody--carolyn-beagley",
+    "linkedin": "https://linkedin.com/in/carolyn-beagley-1b79013b",
+    "claimIds": [
+     "C1",
+     "C3"
+    ]
+   }
+  ],
+  "hooks": [
+   {
+    "text": "New CFO (Mar 2026) from Accent Group inherits a multi-region, multi-channel business just consolidated on NetSuite.",
+    "claimIds": [
+     "C1",
+     "C3",
+     "C5"
+    ]
+   },
+   {
+    "text": "Black Friday volume and marketplace/EDI settlements create heavy reconciliation load.",
+    "claimIds": [
+     "C7",
+     "C8",
+     "C6"
+    ]
+   },
+   {
+    "text": "Shaun's CFO brief asked for end-to-end ownership of the numbers.",
+    "claimIds": [
+     "C4"
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "text": "Fresh NetSuite and Celigo stack; the case study says it reduces manual reconciliation, so they may feel covered.",
+    "claimIds": [
+     "C5"
+    ]
+   },
+   {
+    "text": "Only three people in finance; may be heads-down at peak trading.",
+    "claimIds": [
+     "C7"
+    ]
+   }
+  ],
+  "gaps": [
+   "Carolyn has no public posts found.",
+   "Finance team size taken from internal data, not a public source."
+  ],
+  "searches": [
+   {
+    "query": "Carolyn Beagley CFO Boody",
+    "results": 10
+   },
+   {
+    "query": "Boody case study Odoo NetSuite Annexa WAO Group ERP",
+    "results": 5
+   }
+  ],
+  "drafts": {
+   "first": {
+    "contactId": "boody--carolyn-beagley",
+    "subject": "Reconciling Boody's regions and channels",
+    "body": "Hi Carolyn,\n\nYou joined Boody as CFO from Accent Group into a business selling D2C, wholesale and marketplace across Australia, New Zealand, the US, UK and Europe, now on a single NetSuite backbone. With Black Friday volume landing, the reconciliation behind it (marketplace settlements, payouts, multi-currency) is where finance time tends to go. I built Vert to reconcile and cash code with a traceable trail, turning 4 hours into 5 minutes. How is that handled across regions today?\n\nBest,\nDawoud\nVert | https://vertfinance.tech",
+    "claimIds": [
+     "C1",
+     "C3",
+     "C5",
+     "C6",
+     "C7"
+    ]
+   },
+   "followUp": {
+    "contactId": "boody--carolyn-beagley",
+    "subject": "Re: Reconciling Boody's regions and channels",
+    "body": "Hi Carolyn,\n\nFollowing up on my note last week. Annexa's case study mentions EDI across six global retailers, marketplaces and three Shopify stores all feeding NetSuite. Settlements from each rarely arrive in the shape the ledger expects, so I am curious how your team matches them. Happy to show Vert on a sample month in 10 minutes.\n\nBest,\nDawoud\nVert | https://vertfinance.tech",
+    "claimIds": [
+     "C8",
+     "C5",
+     "C3"
+    ]
+   },
+   "followUp2": {
+    "contactId": "boody--carolyn-beagley",
+    "subject": "Re: Reconciling Boody's regions and channels",
+    "body": "Hi Carolyn,\n\nLast nudge from me. Shaun's CFO search asked for someone to own the numbers end to end at a profitable, scaling global brand. A faster, traceable close is one way to do that without adding headcount. Open to 10 minutes this week?\n\nBest,\nDawoud\nVert | https://vertfinance.tech",
+    "claimIds": [
+     "C4",
+     "C1"
+    ]
+   }
+  }
  },
  "boss-private-clients": {
   "accountId": "boss-private-clients",
@@ -5119,6 +5876,571 @@
     "claimIds": [
      "C4",
      "C6"
+    ]
+   }
+  }
+ },
+ "by-charlotte": {
+  "accountId": "by-charlotte",
+  "accountName": "by charlotte",
+  "status": "complete",
+  "researchedAt": "2026-11-27",
+  "summary": "by charlotte is a Rosebery NSW designer jewellery brand, founder-owned and self-funded, that has scaled from one Paddington store to 16 stores plus online and wholesale. Adam Blogg joined as Director of Finance & IT in March 2026 and shared a May 2026 hiring post for his team at a pivotal point in the growth journey. Its LinkedIn tech profile shows Shopify Plus, Shopify POS, Xero, Workday and Employment Hero, and an ERP rollout was described in 2024.",
+  "sources": [
+   {
+    "id": "S1",
+    "url": "https://linkedin.com/in/adam-blogg-653b6133",
+    "title": "Adam Blogg - LinkedIn",
+    "type": "linkedin",
+    "publisher": "LinkedIn",
+    "date": "2026-11-12"
+   },
+   {
+    "id": "S2",
+    "url": "https://linkedin.com/company/by-charlotte",
+    "title": "by charlotte - LinkedIn",
+    "type": "linkedin",
+    "publisher": "LinkedIn",
+    "date": null
+   },
+   {
+    "id": "S3",
+    "url": "https://www.ragtrader.com.au/news/by-charlotte-enters-wa-with-three-stores",
+    "title": "By Charlotte enters WA with three stores",
+    "type": "news",
+    "publisher": "Ragtrader",
+    "date": "2026-03-19"
+   },
+   {
+    "id": "S4",
+    "url": "https://www.ragtrader.com.au/news/by-charlotte-scales-store-portfolio-to-13",
+    "title": "By Charlotte scales store portfolio to 13",
+    "type": "news",
+    "publisher": "Ragtrader",
+    "date": "2025-10-03"
+   },
+   {
+    "id": "S5",
+    "url": "https://insideretail.com.au/ir-pro/by-charlotte-founder-and-chair-talk-bricks-and-mortar-expansion-202408",
+    "title": "By Charlotte founder and chair talk bricks-and-mortar expansion",
+    "type": "news",
+    "publisher": "Inside Retail Australia",
+    "date": "2024-08-27"
+   },
+   {
+    "id": "S6",
+    "url": "https://www.ragtrader.com.au/news/by-charlotte-reports-double-digit-growth-eyes-more-stores",
+    "title": "By Charlotte reports double-digit growth, eyes more stores",
+    "type": "news",
+    "publisher": "Ragtrader",
+    "date": "2024-09-23"
+   }
+  ],
+  "claims": [
+   {
+    "id": "C1",
+    "text": "by charlotte is headquartered in Rosebery, NSW, founded in 2012.",
+    "sourceIds": [
+     "S2"
+    ],
+    "quote": "Headquartered in Rosebery, New South Wales, Australia, with presence in Canada.",
+    "date": null,
+    "category": "identity",
+    "confidence": "high"
+   },
+   {
+    "id": "C2",
+    "text": "Adam Blogg is listed on LinkedIn as the current Director of Finance & IT at by charlotte, since March 2026, and as a key executive on the company page.",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "Director of Finance & IT - by charlotte (Current) Mar 2026 - Present",
+    "date": "2026-11",
+    "category": "identity",
+    "confidence": "high"
+   },
+   {
+    "id": "C3",
+    "text": "On 28 May 2026 Adam shared a post saying he is hiring into his team at by charlotte at a pivotal point in the growth journey.",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "Exciting opportunity to join my team at by charlotte at a pivotal point in the growth journey.",
+    "date": "2026-05",
+    "category": "hiring",
+    "confidence": "high"
+   },
+   {
+    "id": "C4",
+    "text": "Adam reposted news in May 2026 that by charlotte had opened stores 15 & 16, in Parramatta and Chermside.",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "the opening of by charlotte stores 15 & 16 — Parramatta and Chermside",
+    "date": "2026-05",
+    "category": "person",
+    "confidence": "high"
+   },
+   {
+    "id": "C5",
+    "text": "Adam's background includes improving finance function effectiveness, cash and working capital management at KPMG London and McGrathNicol.",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "improving finance function effectiveness, cash and working capital management, business improvement, due diligence",
+    "date": "2026-11",
+    "category": "person",
+    "confidence": "medium"
+   },
+   {
+    "id": "C6",
+    "text": "In March 2026 Ragtrader reported by charlotte opening three Perth stores, with further expansion planned for 2026.",
+    "sourceIds": [
+     "S3"
+    ],
+    "quote": "The brand will open three stores around Perth in one week",
+    "date": "2026-03",
+    "category": "growth",
+    "confidence": "high"
+   },
+   {
+    "id": "C7",
+    "text": "In October 2025 Ragtrader reported by charlotte expanding to 13 stores across NSW, Queensland and Victoria by Christmas 2025.",
+    "sourceIds": [
+     "S4"
+    ],
+    "quote": "By Charlotte is set to have 13 stores open across New South Wales, Queensland and Victoria by Christmas 2025.",
+    "date": "2025-10",
+    "category": "growth",
+    "confidence": "high"
+   },
+   {
+    "id": "C8",
+    "text": "Executive chair Jane McNally said in 2024 the company's ERP integrates all aspects of the business into a single platform.",
+    "sourceIds": [
+     "S5"
+    ],
+    "quote": "Our ERP integrates all aspects of our business into a single platform.",
+    "date": "2024-08",
+    "category": "tech",
+    "confidence": "medium"
+   },
+   {
+    "id": "C9",
+    "text": "LinkedIn's company profile lists Shopify Plus, Shopify POS, Xero, Workday and Employment Hero in the tech stack.",
+    "sourceIds": [
+     "S2"
+    ],
+    "quote": "shopify, shopify plus, shopify pos, sql, tableau, adobe, keyshot, zbrush, workday",
+    "date": "2026-11",
+    "category": "tech",
+    "confidence": "medium"
+   },
+   {
+    "id": "C10",
+    "text": "In 2024 the executive chair said growth was self-funded, the business entirely owned by its founder, with strong demand in wholesale as well as online.",
+    "sourceIds": [
+     "S6"
+    ],
+    "quote": "all this growth is self-funded, with the business entirely owned by its founder Charlotte Blakeney.",
+    "date": "2024-09",
+    "category": "firm",
+    "confidence": "medium"
+   }
+  ],
+  "people": [
+   {
+    "name": "Adam Blogg",
+    "title": "Director of Finance & IT",
+    "contactId": "by-charlotte--adam-blogg",
+    "linkedin": "https://www.linkedin.com/in/adam-blogg-653b6133",
+    "claimIds": [
+     "C2",
+     "C3",
+     "C4",
+     "C5"
+    ]
+   },
+   {
+    "name": "Clare Taylor",
+    "title": "Head of Finance",
+    "contactId": "by-charlotte--clare-taylor",
+    "linkedin": "https://linkedin.com/in/clare-taylor-22039815",
+    "claimIds": []
+   }
+  ],
+  "hooks": [
+   {
+    "text": "Adam's May 2026 hiring post and repost of store openings 15 and 16: the finance team is scaling with the store network.",
+    "claimIds": [
+     "C3",
+     "C4"
+    ]
+   },
+   {
+    "text": "Store rollout from one store to 16 plus online and wholesale means POS takings and card settlements per store.",
+    "claimIds": [
+     "C7",
+     "C6",
+     "C4"
+    ]
+   },
+   {
+    "text": "Adam's cash and working capital background suggests he will respond to close-time leakage framing.",
+    "claimIds": [
+     "C5"
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "text": "Adam started in March 2026 and a new ERP/systems agenda may absorb attention; ERP already integrates the business.",
+    "claimIds": [
+     "C2",
+     "C8"
+    ]
+   },
+   {
+    "text": "Account record flags revenue possibly above the target band; company has grown to roughly 90 staff.",
+    "claimIds": [
+     "C7"
+    ]
+   },
+   {
+    "text": "Adam's LinkedIn About still describes a prior Woolworths role, so current-role details rely on the experience entry.",
+    "claimIds": [
+     "C2"
+    ]
+   }
+  ],
+  "gaps": [
+   "No podcast or video content found.",
+   "ERP vendor not named in sources read.",
+   "No direct posts by Adam on reconciliation or close."
+  ],
+  "searches": [
+   {
+    "query": "by charlotte jewellery Ragtrader growth stores ERP Adam Blogg Director of Finance",
+    "results": 10
+   }
+  ],
+  "drafts": {
+   "first": {
+    "contactId": "by-charlotte--adam-blogg",
+    "subject": "Store-by-store close at by charlotte",
+    "claimIds": [
+     "C3",
+     "C4",
+     "C9"
+    ],
+    "body": "Hi Adam,\n\nSaw you reposted the opening of by charlotte stores 15 & 16 in Parramatta and Chermside, and your hiring post about joining your team at a pivotal point in the growth journey. With Shopify Plus, Shopify POS and a growing store network, I expect store takings and card settlements to take real close time. I'm Dawoud, founder of Vert, which helps finance teams reconcile and cash code 2x faster with a traceable audit trail. How much of your month-end goes on store-by-store reconciling?\n\nBest,\nDawoud\nVert | https://vertfinance.tech"
+   },
+   "followUp": {
+    "contactId": "by-charlotte--adam-blogg",
+    "subject": "Re: Store-by-store close at by charlotte",
+    "claimIds": [
+     "C5",
+     "C7"
+    ],
+    "body": "Hi Adam,\n\nFollowing up on my earlier note. You have spent years improving finance function effectiveness, cash and working capital management at KPMG and McGrathNicol, so you will see quickly where close time leaks. With 13 stores by Christmas 2025 and more since, Vert takes the reconciling off your team, with a traceable audit trail. Worth a 10 min walkthrough?\n\nBest,\nDawoud\nVert | https://vertfinance.tech"
+   },
+   "followUp2": {
+    "contactId": "by-charlotte--adam-blogg",
+    "subject": "Re: Store-by-store close at by charlotte",
+    "claimIds": [
+     "C6",
+     "C3"
+    ],
+    "body": "Hi Adam,\n\nLast nudge. Three Perth stores opened in March and your team is hiring, so each new store adds another set of takings to reconcile. If reclaiming that time is worth 10 mins, tell me. If not, no worries.\n\nBest,\nDawoud\nVert | https://vertfinance.tech"
+   }
+  }
+ },
+ "bydee": {
+  "accountId": "bydee",
+  "accountName": "Bydee",
+  "status": "complete",
+  "researchedAt": "2026-11-27",
+  "summary": "Bydee is a Sydney-based swimwear and resort wear brand that sells mostly to the US via a dedicated Shopify Plus US store, launched a US warehouse in May 2025 and localised for the UK. Padraig Spillane is Head of Finance (since October 2025) alongside CFO Emma Fisher; he previously ran a month-end close by working day 5 at Hotsprings.",
+  "sources": [
+   {
+    "id": "S1",
+    "url": "https://linkedin.com/in/padraig-spillane-591a4527",
+    "title": "Padraig Spillane LinkedIn",
+    "type": "linkedin",
+    "publisher": "LinkedIn",
+    "date": "2026-11-11"
+   },
+   {
+    "id": "S2",
+    "url": "https://www.ragtrader.com.au/news/bydee-scores-triple-digit-sales-boom-globally",
+    "title": "Bydee scores triple-digit sales boom globally",
+    "type": "news",
+    "publisher": "Ragtrader",
+    "date": "2024-11-20"
+   },
+   {
+    "id": "S3",
+    "url": "https://linkedin.com/company/bydee",
+    "title": "Bydee LinkedIn company page",
+    "type": "linkedin",
+    "publisher": "LinkedIn",
+    "date": "2025-05-16"
+   },
+   {
+    "id": "S4",
+    "url": "https://vitamagazine.com/2026/01/08/swim-sold-out-repeated-how-bydee-rode-the-alix-earle-wave/",
+    "title": "Swim, Sold Out, Repeated: How Bydee Rode The Alix Earle Wave",
+    "type": "news",
+    "publisher": "VITA Daily",
+    "date": "2026-01-08"
+   },
+   {
+    "id": "S5",
+    "url": "https://www.shopify.com/case-studies/bydee",
+    "title": "Bydee grows global sales with Shopify Plus",
+    "type": "website",
+    "publisher": "Shopify",
+    "date": null
+   },
+   {
+    "id": "S6",
+    "url": "https://insideretail.com.au/ir-pro/bikinis-on-the-kitchen-bench-to-a-global-resort-wear-brand-bydee-boomed-700-202406",
+    "title": "From bikinis on a kitchen bench to global resort wear brand",
+    "type": "news",
+    "publisher": "Inside Retail Australia",
+    "date": "2024-06-28"
+   }
+  ],
+  "claims": [
+   {
+    "id": "C1",
+    "text": "Bydee is an Australian swimwear brand formed in 2013 and headquartered in Sydney.",
+    "sourceIds": [
+     "S3"
+    ],
+    "quote": "Bydee is an Australian swimwear brand, formed in 2013.",
+    "date": null,
+    "category": "identity",
+    "confidence": "high"
+   },
+   {
+    "id": "C2",
+    "text": "Padraig Spillane is Head of Finance at Bydee (current), in the role since October 2025.",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "Head of Finance - Bydee (Current) Oct 2025 - Present",
+    "date": "2026-11",
+    "category": "identity",
+    "confidence": "high"
+   },
+   {
+    "id": "C3",
+    "text": "At Hotsprings, Padraig as Group Financial Controller completed month end by mid-day on working day 5 including board reports, and ran FX hedging for three brands.",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "Complete month end by mid-day on working day 5 including all Board Reports and reforecasting",
+    "date": "2025-10",
+    "category": "person",
+    "confidence": "high"
+   },
+   {
+    "id": "C4",
+    "text": "At ForHealth Group Padraig overhauled balance sheet reconciliations after a system and entity transition.",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "Overhaul of BS reconciliations after transition from parent company to independent entity",
+    "date": "2022-10",
+    "category": "person",
+    "confidence": "high"
+   },
+   {
+    "id": "C5",
+    "text": "Bydee's founder told Ragtrader in November 2024 that US sales were 60 per cent of the business and global sales had grown 110 per cent year on year.",
+    "sourceIds": [
+     "S2"
+    ],
+    "quote": "recorded a 110 per cent growth in global sales year-on-year, with US sales dominating",
+    "date": "2024-11",
+    "category": "growth",
+    "confidence": "medium"
+   },
+   {
+    "id": "C6",
+    "text": "The founder said the UK had launched the prior year with order volumes up 240 per cent since launch.",
+    "sourceIds": [
+     "S2"
+    ],
+    "quote": "The UK is a growing market for us, having launched there last year with order volumes increasing by 240 per cent since launch",
+    "date": "2024-11",
+    "category": "growth",
+    "confidence": "medium"
+   },
+   {
+    "id": "C7",
+    "text": "Bydee launched a US warehouse in May 2025, so US customers can shop tariff-free.",
+    "sourceIds": [
+     "S3"
+    ],
+    "quote": "We’ve officially launched our US warehouse!",
+    "date": "2025-05",
+    "category": "news",
+    "confidence": "medium"
+   },
+   {
+    "id": "C8",
+    "text": "In January 2026 Bydee's founder said US sales doubled year on year during the traditional US off-peak period.",
+    "sourceIds": [
+     "S4"
+    ],
+    "quote": "Seeing US sales double year-on-year during what is traditionally the US off-peak period",
+    "date": "2026-01",
+    "category": "news",
+    "confidence": "high"
+   },
+   {
+    "id": "C9",
+    "text": "Founder Dessy Hairis said VAT and duties in the UK are a real hindrance to Australian businesses, which shaped Bydee's localised UK site.",
+    "sourceIds": [
+     "S6"
+    ],
+    "quote": "VAT and duties in the UK are a real hindrance to Australian businesses",
+    "date": "2024-06",
+    "category": "pain",
+    "confidence": "medium"
+   },
+   {
+    "id": "C10",
+    "text": "Bydee uses Shopify Plus with expansion stores, including a dedicated US store alongside the main Australia and New Zealand store.",
+    "sourceIds": [
+     "S5"
+    ],
+    "quote": "Bydee used Shopify expansion stores to create an online store dedicated to the US and international market",
+    "date": null,
+    "category": "tech",
+    "confidence": "medium"
+   },
+   {
+    "id": "C11",
+    "text": "LinkedIn lists Emma Fisher as Bydee's CFO and Dessy Hairis as founder and creative director.",
+    "sourceIds": [
+     "S3"
+    ],
+    "quote": "Emma Fisher: CFO",
+    "date": null,
+    "category": "firm",
+    "confidence": "medium"
+   }
+  ],
+  "people": [
+   {
+    "name": "Padraig Spillane",
+    "title": "Head of Finance",
+    "contactId": "bydee--padraig-spillane",
+    "linkedin": "https://linkedin.com/in/padraig-spillane-591a4527",
+    "claimIds": [
+     "C2",
+     "C3",
+     "C4"
+    ]
+   },
+   {
+    "name": "Emma Fisher",
+    "title": "CFO",
+    "contactId": "bydee--emma-fisher",
+    "linkedin": "https://www.linkedin.com/in/emma-fisher-22a021a3",
+    "claimIds": [
+     "C11"
+    ]
+   }
+  ],
+  "hooks": [
+   {
+    "text": "US store, US warehouse and UK localisation mean Shopify payouts, FX and inventory-location reconciling each month for a lean team.",
+    "claimIds": [
+     "C7",
+     "C10",
+     "C6",
+     "C8"
+    ]
+   },
+   {
+    "text": "Padraig is known for fast closes (working day 5) and has overhauled reconciliations before, so he values rigour and speed.",
+    "claimIds": [
+     "C3",
+     "C4"
+    ]
+   },
+   {
+    "text": "UK VAT and duties and US tariffs add landed-cost and tax journals.",
+    "claimIds": [
+     "C9",
+     "C7"
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "text": "CFO Emma Fisher is based in Lisbon and is the likely sponsor; Padraig joined only in October 2025 so tooling may still be in transition.",
+    "claimIds": [
+     "C2",
+     "C11"
+    ]
+   },
+   {
+    "text": "Several growth figures come from 2024 coverage and may be out of date.",
+    "claimIds": [
+     "C5",
+     "C6"
+    ]
+   }
+  ],
+  "gaps": [
+   "No posts by Padraig found.",
+   "ERP/accounting system not confirmed.",
+   "No finance job ads found."
+  ],
+  "searches": [
+   {
+    "query": "Bydee swimwear Australia US warehouse UK launch growth 2026",
+    "results": 8
+   },
+   {
+    "query": "Padraig Spillane Head of Finance Bydee",
+    "results": 6
+   }
+  ],
+  "drafts": {
+   "first": {
+    "contactId": "bydee--padraig-spillane",
+    "subject": "Month-end across Bydee's US and AU stores",
+    "body": "Hi Padraig, I saw Bydee launched a US warehouse and that US sales doubled year on year during the US off-peak. With a dedicated US Shopify store beside the Australian one, plus UK customers, payouts, FX and stock locations all need reconciling each month. Having closed by working day 5 at Hotsprings, you know the standard. I built Vert to turn hours of manual reconciliation into minutes, with a trail you can trace. Which payouts take longest to match?\n\nBest,\nDawoud\nVert | https://vertfinance.tech",
+    "claimIds": [
+     "C7",
+     "C8",
+     "C10",
+     "C3"
+    ]
+   },
+   "followUp": {
+    "contactId": "bydee--padraig-spillane",
+    "subject": "Re: Month-end across Bydee's US and AU stores",
+    "body": "Hi Padraig, following up on my note last week. Dessy told Inside Retail that UK VAT and duties are a real hindrance for Australian brands, and with stock now in a US warehouse, landed cost and duties reach your journals too. Vert matches the underlying payouts and bank lines in minutes, with a trail your auditors can follow. Do you reconcile the US and AU stores separately each month?\n\nBest,\nDawoud\nVert | https://vertfinance.tech",
+    "claimIds": [
+     "C9",
+     "C7",
+     "C10"
+    ]
+   },
+   "followUp2": {
+    "contactId": "bydee--padraig-spillane",
+    "subject": "Re: Month-end across Bydee's US and AU stores",
+    "body": "Hi Padraig, last nudge from me. At ForHealth you overhauled balance sheet reconciliations after a system change, so you know where the pain sits. If Bydee's multi-currency payouts are the next candidate, I'd gladly show you Vert in 10 minutes.\n\nBest,\nDawoud\nVert | https://vertfinance.tech",
+    "claimIds": [
+     "C4",
+     "C2"
     ]
    }
   }
@@ -13369,7 +14691,7 @@
    "followUp": {
     "contactId": "gew-rzhaus-spice-house--jessica-layton",
     "subject": "Re: Month-end as Gewürzhaus grows",
-    "body": "Hi Jessica, following up on my earlier note. You have been opening stores, including the new SA store you shared last October, and hiring across HR and buying. Vert gives a finance team time back by automating store and online reconciliations with a traceable audit trail. Would a 10 min walkthrough be useful?\n\nBest,\nDawoud\nVert | https://vertfinance.tech",
+    "body": "Hi Jessica, following up on my earlier note. You have been opening stores, including the new SA store whose roles you shared in 2024 and hiring across HR and buying. Vert gives a finance team time back by automating store and online reconciliations with a traceable audit trail. Would a 10 min walkthrough be useful?\n\nBest,\nDawoud\nVert | https://vertfinance.tech",
     "claimIds": [
      "C8",
      "C4",
@@ -16158,6 +17480,236 @@
     "claimIds": [
      "C5",
      "C10"
+    ]
+   }
+  }
+ },
+ "indepth-accounting": {
+  "accountId": "indepth-accounting",
+  "accountName": "Indepth Accounting",
+  "status": "complete",
+  "researchedAt": "2026-11-26",
+  "summary": "Indepth Accounting is a Maroochydore QLD advisory-led firm founded in 2018 by Director Renee Cooper, named Regional/Suburban Firm of the Year at the 2026 Australian Accounting Awards. A August 2026 NAB feature says the 13-person team has been building custom AI agents and workflow automation, including a BAS process agent and a tax statement review agent.",
+  "sources": [
+   {
+    "id": "S1",
+    "url": "https://www.indepthaccounting.com.au/renee-cooper/",
+    "title": "Renee Cooper - Indepth Accounting",
+    "type": "website",
+    "publisher": "Indepth Accounting",
+    "date": null
+   },
+   {
+    "id": "S2",
+    "url": "https://www.nab.com.au/news/technology-ai/how-australian-small-businesses-are-using-ai-to-save-time",
+    "title": "How Australian small businesses are using AI to save time and improve productivity",
+    "type": "news",
+    "publisher": "NAB",
+    "date": "2026-08-21"
+   },
+   {
+    "id": "S3",
+    "url": "https://au.linkedin.com/in/renee-cooper-62383b24",
+    "title": "Renee Cooper | LinkedIn",
+    "type": "linkedin",
+    "publisher": "LinkedIn",
+    "date": "2026-10-17"
+   },
+   {
+    "id": "S4",
+    "url": "https://members.maroochy.org/list/member/indepth-accounting-489",
+    "title": "InDepth Accounting | Maroochydore Chamber of Commerce",
+    "type": "directory",
+    "publisher": "Maroochydore Chamber of Commerce",
+    "date": null
+   },
+   {
+    "id": "S5",
+    "url": "https://linkedin.com/company/indepth-accounting",
+    "title": "Indepth Accounting | LinkedIn",
+    "type": "linkedin",
+    "publisher": "LinkedIn",
+    "date": "2026-06-19"
+   }
+  ],
+  "claims": [
+   {
+    "id": "C1",
+    "text": "Indepth Accounting is at 2/8 Denna Street, Maroochydore QLD.",
+    "sourceIds": [
+     "S4"
+    ],
+    "quote": "2/8 Denna Street Maroochydore Queensland 4558",
+    "date": null,
+    "category": "identity",
+    "confidence": "high"
+   },
+   {
+    "id": "C2",
+    "text": "Renee Cooper is the Founder and Director of Indepth Accounting.",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "Renee Cooper is the multi award-winning Founder and Director of InDepth Accounting",
+    "date": null,
+    "category": "identity",
+    "confidence": "high"
+   },
+   {
+    "id": "C3",
+    "text": "Renee's LinkedIn (indexed Oct 2026) shows her as current Director of Indepth Accounting since April 2018.",
+    "sourceIds": [
+     "S3"
+    ],
+    "quote": "Director - Indepth Accounting (Current)",
+    "date": "2026-10",
+    "category": "person",
+    "confidence": "high"
+   },
+   {
+    "id": "C4",
+    "text": "A NAB feature (Aug 2026) says Renee's team had been experimenting with AI for about 18 months.",
+    "sourceIds": [
+     "S2"
+    ],
+    "quote": "her team had been experimenting with AI for about 18 months",
+    "date": "2026-08",
+    "category": "news",
+    "confidence": "high"
+   },
+   {
+    "id": "C5",
+    "text": "The same NAB feature says the firm has developed custom AI agents and workflow automation.",
+    "sourceIds": [
+     "S2"
+    ],
+    "quote": "development of custom AI agents and workflow automation",
+    "date": "2026-08",
+    "category": "news",
+    "confidence": "high"
+   },
+   {
+    "id": "C6",
+    "text": "Indepth built an agent that steps team members through firm processes such as collating a BAS.",
+    "sourceIds": [
+     "S2"
+    ],
+    "quote": "the agent can step through the business’s process",
+    "date": "2026-08",
+    "category": "news",
+    "confidence": "high"
+   },
+   {
+    "id": "C7",
+    "text": "Renee said technology can generate analysis but businesses still need someone to ask the right questions and turn insights into action.",
+    "sourceIds": [
+     "S2"
+    ],
+    "quote": "Technology can generate analysis, but businesses still need someone who can ask the right questions, provide accountability and help turn insights into action",
+    "date": "2026-08",
+    "category": "person",
+    "confidence": "high"
+   },
+   {
+    "id": "C8",
+    "text": "Indepth won Regional/Suburban Firm of the Year at the 2026 Australian Accounting Awards (company post, Jun 2026).",
+    "sourceIds": [
+     "S5"
+    ],
+    "quote": "Indepth Accounting has won Regional/Suburban Firm of the Year at the 2026 Australian Accounting Awards",
+    "date": "2026-06",
+    "category": "news",
+    "confidence": "high"
+   },
+   {
+    "id": "C9",
+    "text": "NAB reports Indepth has 13 staff including administrators, bookkeepers and senior accountants.",
+    "sourceIds": [
+     "S2"
+    ],
+    "quote": "The business has 13 staff, including administrators, bookkeepers and senior accountants",
+    "date": "2026-08",
+    "category": "firm",
+    "confidence": "high"
+   }
+  ],
+  "people": [
+   {
+    "name": "Renee Cooper",
+    "title": "Director",
+    "contactId": "indepth-accounting--renee-cooper",
+    "linkedin": "https://www.linkedin.com/in/renee-cooper-62383b24",
+    "claimIds": [
+     "C2",
+     "C3",
+     "C5",
+     "C7"
+    ]
+   }
+  ],
+  "hooks": [
+   {
+    "text": "Renee's team is actively building AI agents for BAS and tax review; reconciliation with an audit trail is a natural next workflow.",
+    "claimIds": [
+     "C5",
+     "C6"
+    ]
+   },
+   {
+    "text": "Renee frames AI as freeing people for advisory work, which matches Vert's pitch.",
+    "claimIds": [
+     "C7",
+     "C9"
+    ]
+   },
+   {
+    "text": "Recent national award gives a congratulatory opener and signals growth.",
+    "claimIds": [
+     "C8"
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "text": "Indepth builds its own AI agents and may prefer in-house automation over buying a tool; possible competitor-style overlap.",
+    "claimIds": [
+     "C4",
+     "C5",
+     "C6"
+    ]
+   }
+  ],
+  "gaps": [
+   "No hiring ads, Xero/MYOB partner status or podcast found."
+  ],
+  "searches": [
+   {
+    "query": "Renee Cooper Indepth Accounting",
+    "results": 8
+   },
+   {
+    "query": "NAB Indepth Accounting AI article fetch",
+    "results": 1
+   }
+  ],
+  "drafts": {
+   "first": null,
+   "followUp": {
+    "contactId": "indepth-accounting--renee-cooper",
+    "subject": "Re: Idea for Indepth Accounting",
+    "body": "Hi Renee,\n\nFollowing up on my note on Monday. I read the NAB piece on your custom AI agents, including the one that walks the team through collating a BAS. Reconciliation looks like a natural next workflow: Vert takes 4 hours of manual reconciling down to 5 minutes, and every match is traceable for review. Would a short walkthrough be useful?\n\nBest,\nDawoud\nVert | https://vertfinance.tech",
+    "claimIds": [
+     "C5",
+     "C6"
+    ]
+   },
+   "followUp2": {
+    "contactId": "indepth-accounting--renee-cooper",
+    "subject": "Re: Idea for Indepth Accounting",
+    "body": "Hi Renee,\n\nLast note. You said technology can generate analysis but clients still need someone to ask the right questions. Vert handles reconciling and cash coding so your 13 people get more time for exactly that. Happy to show it in 10 minutes.\n\nBest,\nDawoud\nVert | https://vertfinance.tech",
+    "claimIds": [
+     "C7",
+     "C9"
     ]
    }
   }
@@ -20752,6 +22304,336 @@
      "C6",
      "C4"
     ]
+   }
+  }
+ },
+ "meir": {
+  "accountId": "meir",
+  "accountName": "Meir",
+  "status": "complete",
+  "researchedAt": "2026-11-26",
+  "summary": "Meir is a Melbourne (Albion) premium tapware brand running Acumatica and Shopify, which won the 2025 MYOB Acumatica Business Breakthrough Award and has grown fast, including a Sept 2025 partnership with Nood Co. Kamal Bapna is the confirmed current Finance Manager (CPA, FX management background). The listed primary contact, Maddie Collins, could not be confirmed at Meir, but she is the only contact with an email (Kamal Bapna has none), so drafts go to Maddie.",
+  "sources": [
+   {
+    "id": "S1",
+    "url": "https://linkedin.com/in/kamal-bapna-cpa-34731898",
+    "title": "Kamal Bapna CPA - LinkedIn",
+    "type": "linkedin",
+    "publisher": "LinkedIn",
+    "date": "2026-11-07"
+   },
+   {
+    "id": "S2",
+    "url": "https://www.linkedin.com/posts/acacia-consulting-services_congratulations-again-to-meir-and-peter-gouraros-activity-7404291137429127168-8gh6",
+    "title": "Congratulations again to Meir and Peter Gouraros (Acumatica Business Breakthrough Award)",
+    "type": "linkedin",
+    "publisher": "Acacia Consulting Services",
+    "date": "2025-12-09"
+   },
+   {
+    "id": "S3",
+    "url": "https://www.meir.com.au/pages/about-us",
+    "title": "About Us - Meir Australia",
+    "type": "website",
+    "publisher": "Meir",
+    "date": null
+   },
+   {
+    "id": "S4",
+    "url": "https://www.applianceretailer.com.au/meir-nood-co-celebrate-business-collaboration/",
+    "title": "Meir & Nood Co celebrate business collaboration",
+    "type": "news",
+    "publisher": "Appliance Retailer",
+    "date": "2025-09-16"
+   },
+   {
+    "id": "S5",
+    "url": "https://jobau.org/inventory_melbourne-c1006235/2026-10-meir_i4244108808",
+    "title": "Inventory and fulfilment controller - Meir",
+    "type": "job",
+    "publisher": "jobau.org",
+    "date": "2026-10-14"
+   },
+   {
+    "id": "S6",
+    "url": "https://linkedin.com/company/meir-australia",
+    "title": "Meir - LinkedIn company page",
+    "type": "linkedin",
+    "publisher": "LinkedIn",
+    "date": null
+   },
+   {
+    "id": "S7",
+    "url": "https://jobs-au.jobflurry.com/details/5AA1CD83E6CDA4809F72CE65D569A0B4/financial-controller",
+    "title": "Financial Controller - Meir (job ad)",
+    "type": "job",
+    "publisher": "TheBigJobsite",
+    "date": null
+   }
+  ],
+  "claims": [
+   {
+    "id": "C1",
+    "text": "Meir's own site describes it as an Australian, family-owned, multiple-award-winning company making premium bathroom and kitchen products since 2012.",
+    "sourceIds": [
+     "S3"
+    ],
+    "quote": "We are Meir. A multiple-award winning, Australian, family-owned company that strives for perfection in manufacturing and service.",
+    "date": "2026-11",
+    "category": "identity",
+    "confidence": "high"
+   },
+   {
+    "id": "C2",
+    "text": "Meir is headquartered in Albion, Victoria.",
+    "sourceIds": [
+     "S6"
+    ],
+    "quote": "Headquartered in Albion, Victoria, Australia, with presence in United States.",
+    "date": "2026-11",
+    "category": "identity",
+    "confidence": "medium"
+   },
+   {
+    "id": "C3",
+    "text": "Kamal Bapna is currently Finance Manager at Meir (since Nov 2024).",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "Finance Manager at Meir",
+    "date": "2026-11",
+    "category": "identity",
+    "confidence": "high"
+   },
+   {
+    "id": "C4",
+    "text": "Kamal Bapna's profile highlights in-depth knowledge of foreign exchange management strategies and leading system and process change.",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "I have developed an in depth knowledge of Foreign Exchange (FX) management strategies",
+    "date": "2026-11",
+    "category": "person",
+    "confidence": "high"
+   },
+   {
+    "id": "C5",
+    "text": "Meir won the MYOB Acumatica Business Breakthrough Award for 2025, per its Acumatica partner Acacia.",
+    "sourceIds": [
+     "S2"
+    ],
+    "quote": "Congratulations again to Meir and Peter Gouraros, who were recognised as winners of the MYOB Acumatica Business Breakthrough Award for 2025.",
+    "date": "2025-12",
+    "category": "news",
+    "confidence": "high"
+   },
+   {
+    "id": "C6",
+    "text": "Meir's Acumatica implementation was credited with saving over 30% in admin time.",
+    "sourceIds": [
+     "S2"
+    ],
+    "quote": "\"MYOB Acumatica has saved us over 30% in admin time.\" states Peter Gouraros.",
+    "date": "2025-12",
+    "category": "tech",
+    "confidence": "high"
+   },
+   {
+    "id": "C7",
+    "text": "Meir's LinkedIn tech stack lists Acumatica, MYOB and Shopify.",
+    "sourceIds": [
+     "S6"
+    ],
+    "quote": "Tech Stack: acumatica, myob, unify, google ads, klaviyo, shopify",
+    "date": "2026-11",
+    "category": "tech",
+    "confidence": "medium"
+   },
+   {
+    "id": "C8",
+    "text": "In Sept 2025 founder Rick Bazerghi said Meir's FY sales were up 85% and announced a partnership with Nood Co.",
+    "sourceIds": [
+     "S4"
+    ],
+    "quote": "He said FY sales are up 85%, the fifth year of triple digit growth.",
+    "date": "2025-09",
+    "category": "growth",
+    "confidence": "high"
+   },
+   {
+    "id": "C9",
+    "text": "Meir advertised (Oct 2026) a new Inventory and Fulfilment Controller role, to make Acumatica the single source of truth for inventory data.",
+    "sourceIds": [
+     "S5"
+    ],
+    "quote": "Make Acumatica the single source of truth for inventory data",
+    "date": "2026-10",
+    "category": "hiring",
+    "confidence": "high"
+   },
+   {
+    "id": "C10",
+    "text": "The same ad has the role managing stock turns and working capital and holding suppliers and freight partners to standards.",
+    "sourceIds": [
+     "S5"
+    ],
+    "quote": "Manage stock turns, SLOB and working capital against clear targets",
+    "date": "2026-10",
+    "category": "hiring",
+    "confidence": "high"
+   },
+   {
+    "id": "C11",
+    "text": "Meir is sold in 14 countries and over 2,000 retailers in Australia.",
+    "sourceIds": [
+     "S6"
+    ],
+    "quote": "Available in 14 countries worldwide and over 2,000 retailers in Australia.",
+    "date": "2026-11",
+    "category": "clients",
+    "confidence": "medium"
+   },
+   {
+    "id": "C12",
+    "text": "Meir ran a Financial Controller job ad (undated) citing growth, systems optimisation and preferred MYOB Acumatica experience.",
+    "sourceIds": [
+     "S7"
+    ],
+    "quote": "Experience implementing or optimising ERP systems, particularly MYOB Acumatica",
+    "date": "2026",
+    "category": "hiring",
+    "confidence": "medium"
+   }
+  ],
+  "people": [
+   {
+    "name": "Kamal Bapna",
+    "title": "Finance Manager",
+    "contactId": "meir--kamal-bapna",
+    "linkedin": "https://linkedin.com/in/kamal-bapna-cpa-34731898",
+    "claimIds": [
+     "C3",
+     "C4"
+    ]
+   },
+   {
+    "name": "Maddie Collins",
+    "title": "Financial Controller (per accounts.json; not confirmed)",
+    "contactId": "meir--maddie-collins",
+    "linkedin": null,
+    "claimIds": [
+     "C12"
+    ]
+   }
+  ],
+  "hooks": [
+   {
+    "text": "Award-winning Acumatica rollout already saved admin time; the remaining pain is the reconciliation layer around it (stockist receipts, Shopify, FX).",
+    "claimIds": [
+     "C5",
+     "C6",
+     "C7"
+    ]
+   },
+   {
+    "text": "Kamal's FX management background plus a business growing fast across 14 countries.",
+    "claimIds": [
+     "C4",
+     "C11"
+    ]
+   },
+   {
+    "text": "New Inventory and Fulfilment Controller role signals stock/working-capital tightening and Acumatica as source of truth.",
+    "claimIds": [
+     "C9",
+     "C10"
+    ]
+   },
+   {
+    "text": "Sales up 85% and the Nood Co partnership mean more stockist transactions to match each month.",
+    "claimIds": [
+     "C8"
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "text": "Drafts are addressed to Maddie Collins only because Kamal Bapna has no email on file; find Kamal's email and re-address if Maddie has left.",
+    "claimIds": [
+     "C3"
+    ]
+   },
+   {
+    "text": "Heavily invested in Acumatica (award, partner Acacia); may see Vert as overlap, so position as the reconciliation layer on top.",
+    "claimIds": [
+     "C5",
+     "C6"
+    ]
+   },
+   {
+    "text": "Listed primary contact Maddie Collins (Financial Controller) could not be confirmed at Meir, and an undated Financial Controller job ad exists, so the FC seat may be vacant or changed.",
+    "claimIds": [
+     "C12"
+    ]
+   },
+   {
+    "text": "Partnership with Nood Co (Sept 2025) may bring structure or finance changes.",
+    "claimIds": [
+     "C8"
+    ]
+   }
+  ],
+  "gaps": [
+   "No current LinkedIn/web evidence that Maddie Collins works at Meir.",
+   "No podcast, video or Facebook content found for Kamal Bapna.",
+   "Meir careers page returned 404; job ad date for the Financial Controller role is unknown."
+  ],
+  "searches": [
+   {
+    "query": "Meir tapware Australia Kamal Bapna Finance Manager Acumatica",
+    "results": 6
+   },
+   {
+    "query": "Meir Australia tapware brand growth 14 countries record revenue scalable systems",
+    "results": 6
+   },
+   {
+    "query": "Maddie Collins Financial Controller Meir",
+    "results": 0
+   },
+   {
+    "query": "meir.com.au home / about-us / careers (fetched)",
+    "results": 2
+   }
+  ],
+  "drafts": {
+   "first": {
+    "contactId": "meir--maddie-collins",
+    "subject": "Acumatica and the reconciliation layer at Meir",
+    "claimIds": [
+     "C5",
+     "C6",
+     "C7"
+    ],
+    "body": "Hi Maddie,\n\nMeir winning the MYOB Acumatica Business Breakthrough Award for 2025, with Acumatica credited for saving over 30% in admin time, tells me your team has already automated a lot. What usually stays manual is the layer around it: Shopify payouts, stockist receipts and FX. I built Vert to take reconciliation and cash coding from hours to minutes, with every match traceable. How much of your month-end still sits in spreadsheets outside Acumatica?\n\nBest,\nDawoud\nVert | https://vertfinance.tech"
+   },
+   "followUp": {
+    "contactId": "meir--maddie-collins",
+    "subject": "Re: Acumatica and the reconciliation layer at Meir",
+    "claimIds": [
+     "C8",
+     "C11"
+    ],
+    "body": "Hi Maddie,\n\nFollowing up on my note last week. Rick Bazerghi told Appliance Retailer that Meir's FY sales were up 85%, and with stockists across 14 countries that usually means a lot more receipts and rebates to match every month. Would a 10 min look at how Vert clears those matches without anyone touching a spreadsheet be useful?\n\nBest,\nDawoud\nVert | https://vertfinance.tech"
+   },
+   "followUp2": {
+    "contactId": "meir--maddie-collins",
+    "subject": "Re: Acumatica and the reconciliation layer at Meir",
+    "claimIds": [
+     "C9",
+     "C10"
+    ],
+    "body": "Hi Maddie,\n\nLast note from me. I saw Meir is hiring an Inventory and Fulfilment Controller to make Acumatica the single source of truth for inventory data. Once stock is clean, the finance side is tying freight and supplier invoices back to the ledger, which Vert does in minutes. Worth 10 minutes?\n\nBest,\nDawoud\nVert | https://vertfinance.tech"
    }
   }
  },
@@ -30683,6 +32565,496 @@
    }
   }
  },
+ "slickhair": {
+  "accountId": "slickhair",
+  "accountName": "SLICKHAIR.",
+  "status": "complete",
+  "researchedAt": "2026-11-26",
+  "summary": "SLICKHAIR is a Melbourne hair-styling brand founded by Mia Plecic, now described as an 8-figure global brand in thousands of stores with four warehouses. Amy Fox joined in 2026 as Global Financial Controller to lead finance through international growth, and Mia announced in Nov 2025 she is exploring private equity investment for the US. Amy's only email on file is a Goldi Group address, the firm she left in June 2026.",
+  "sources": [
+   {
+    "id": "S1",
+    "url": "https://www.linkedin.com/posts/amy-fox-fcfo_ive-been-working-with-slickhair-for-the-activity-7481991312716791809-avUq",
+    "title": "Amy Fox joins SLICKHAIR as Global Financial Controller",
+    "type": "linkedin",
+    "publisher": "LinkedIn",
+    "date": "2026-07-12"
+   },
+   {
+    "id": "S2",
+    "url": "https://www.linkedin.com/posts/miaplecic_after-five-years-of-fully-bootstrapping-activity-7398918527103143936-sse7",
+    "title": "Mia Plecic: exploring private equity investment",
+    "type": "linkedin",
+    "publisher": "LinkedIn",
+    "date": "2025-11-25"
+   },
+   {
+    "id": "S3",
+    "url": "https://exa.ai/library/person/6q8pqtwplwj",
+    "title": "Amy Fox - Global Financial Controller | SLICKHAIR (LinkedIn profile)",
+    "type": "linkedin",
+    "publisher": "LinkedIn",
+    "date": "2026-10-22"
+   },
+   {
+    "id": "S4",
+    "url": "https://www.news.com.au/finance/work/careers/it-was-a-bit-of-a-shock-aussie-comes-up-with-multimillion-dollar-idea-in-the-middle-of-lockdown/news-story/c9ae67468d75843a3b72b6590c586549",
+    "title": "Aussie comes up with multi-million dollar idea in the middle of lockdown",
+    "type": "news",
+    "publisher": "news.com.au",
+    "date": "2025-09-12"
+   },
+   {
+    "id": "S5",
+    "url": "https://bestie.femalefounderworld.com/podcasts/female-founder-world/episodes/2148977912",
+    "title": "Mia Plecic Built 'Slick Hair' With $500",
+    "type": "podcast",
+    "publisher": "Female Founder World",
+    "date": "2025-02-10"
+   },
+   {
+    "id": "S6",
+    "url": "https://www.linkedin.com/posts/miaplecic_five-years-ago-today-i-took-a-leap-of-faith-activity-7272563751365537792-mA1b",
+    "title": "Mia Plecic: five years of SLICKHAIR",
+    "type": "linkedin",
+    "publisher": "LinkedIn",
+    "date": "2024-12-11"
+   }
+  ],
+  "claims": [
+   {
+    "id": "C1",
+    "text": "SLICKHAIR is headquartered in Melbourne, Victoria.",
+    "sourceIds": [
+     "S3"
+    ],
+    "quote": "Headquartered in Melbourne, Victoria, Australia",
+    "date": null,
+    "category": "identity",
+    "confidence": "high"
+   },
+   {
+    "id": "C2",
+    "text": "Amy Fox announced in July 2026 she joined SLICKHAIR as Global Financial Controller, leading finance through huge international growth.",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "I’ve joined the team as Global Financial Controller, leading the finance function through a period of huge international growth",
+    "date": "2026-07",
+    "category": "person",
+    "confidence": "high"
+   },
+   {
+    "id": "C3",
+    "text": "In the same post Amy said her time at Goldi Group has come to an end.",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "my time at Goldi Group has come to an end",
+    "date": "2026-07",
+    "category": "person",
+    "confidence": "high"
+   },
+   {
+    "id": "C4",
+    "text": "Founder Mia Plecic posted in Nov 2025 that she is exploring private equity investment to scale SLICKHAIR in the US market.",
+    "sourceIds": [
+     "S2"
+    ],
+    "quote": "I’m officially exploring private equity investment to help scale SLICKHAIR deeper into the US market",
+    "date": "2025-11",
+    "category": "growth",
+    "confidence": "high"
+   },
+   {
+    "id": "C5",
+    "text": "Mia describes SLICKHAIR as a profitable 8-figure global brand.",
+    "sourceIds": [
+     "S2"
+    ],
+    "quote": "scaling it into a strong 8-figure global brand, and remaining profitable from day one",
+    "date": "2025-11",
+    "category": "growth",
+    "confidence": "high"
+   },
+   {
+    "id": "C6",
+    "text": "Mia's Dec 2024 post says SLICKHAIR is stocked in more than 4,000 stores in over 10 countries with 4 warehouses across the world.",
+    "sourceIds": [
+     "S6"
+    ],
+    "quote": "stocked in more than 4,000 stores in over 10 countries, we have 4 warehouses across the world",
+    "date": "2024-12",
+    "category": "growth",
+    "confidence": "medium"
+   },
+   {
+    "id": "C7",
+    "text": "news.com.au (Sep 2025) reports SLICKHAIR stocked in over 5,000 retail stores including Woolworths, Priceline, Sephora and Urban Outfitters.",
+    "sourceIds": [
+     "S4"
+    ],
+    "quote": "Slick Hair is now stocked in over 5,000 retail stores worldwide, including Woolworths, Priceline, Sephora, and Urban Outfitters.",
+    "date": "2025-09",
+    "category": "news",
+    "confidence": "medium"
+   },
+   {
+    "id": "C8",
+    "text": "On a Feb 2025 podcast Mia said she is a creative, not a financier person.",
+    "sourceIds": [
+     "S5"
+    ],
+    "quote": "I’m very much a creative, not a financier person",
+    "date": "2025-02",
+    "category": "personal",
+    "confidence": "medium"
+   },
+   {
+    "id": "C9",
+    "text": "On the same podcast Mia said a very big goal was landing a big box retailer in the States.",
+    "sourceIds": [
+     "S5"
+    ],
+    "quote": "a very big goal this year to land a big box retailer in the States",
+    "date": "2025-02",
+    "category": "growth",
+    "confidence": "medium"
+   }
+  ],
+  "people": [
+   {
+    "name": "Amy Fox",
+    "title": "Global Financial Controller",
+    "contactId": "slickhair--amy-fox",
+    "linkedin": "https://www.linkedin.com/in/amy-fox-fcfo",
+    "claimIds": [
+     "C2",
+     "C3"
+    ]
+   },
+   {
+    "name": "Heli Vyas",
+    "title": "Finance & Supply Chain Manager",
+    "contactId": "slickhair--heli-vyas",
+    "linkedin": "https://linkedin.com/in/heli-vyas-590996195",
+    "claimIds": []
+   }
+  ],
+  "hooks": [
+   {
+    "text": "New Global FC leading finance through international growth: window to set up the close process.",
+    "claimIds": [
+     "C2"
+    ]
+   },
+   {
+    "text": "PE exploration means diligence-ready, auditable books will matter.",
+    "claimIds": [
+     "C4",
+     "C5"
+    ]
+   },
+   {
+    "text": "Multi-country footprint with several warehouses and big retailers implies heavy reconciliation load; founder admits finance is not her strength so Amy owns it.",
+    "claimIds": [
+     "C6",
+     "C7",
+     "C8"
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "text": "Amy's only email on file is her Goldi Group address, and she says she left Goldi in 2026: the address may be stale or monitored by Goldi; verify before sending.",
+    "claimIds": [
+     "C3"
+    ]
+   },
+   {
+    "text": "Heli Vyas (finance manager) has no email on file.",
+    "claimIds": [
+     "C2"
+    ]
+   }
+  ],
+  "gaps": [
+   "Official slickhair.com pages not fetched; no finance-specific posts by Amy found after her announcement; tech stack (Shopify/Xero) only from the account record, not cited."
+  ],
+  "searches": [
+   {
+    "query": "SLICKHAIR Amy Fox Mia Plecic",
+    "results": 10
+   }
+  ],
+  "drafts": {
+   "first": {
+    "contactId": "slickhair--amy-fox",
+    "subject": "SLICKHAIR's close",
+    "body": "Hi Amy,\n\nCongratulations on joining SLICKHAIR as Global Financial Controller, leading finance through what you called a period of huge international growth. With stores in over 10 countries, 4 warehouses and Mia exploring private equity for the US, the month-end close likely carries a lot. I built Vert to turn hours of manual reconciliation into minutes, with every match traceable. Open to a 10 min walkthrough this week?\n\nBest,\nDawoud\nVert | https://vertfinance.tech",
+    "claimIds": [
+     "C2",
+     "C4",
+     "C6"
+    ]
+   },
+   "followUp": {
+    "contactId": "slickhair--amy-fox",
+    "subject": "Re: SLICKHAIR's close",
+    "body": "Hi Amy,\n\nFollowing up on my note from earlier this week. Mia has said SLICKHAIR is exploring private equity to scale in the US, which usually means diligence-ready books. Vert reconciles bank and sales-channel activity in minutes and keeps an audit trail behind each match. Could I show you on a sample month?\n\nBest,\nDawoud\nVert | https://vertfinance.tech",
+    "claimIds": [
+     "C2",
+     "C4"
+    ]
+   },
+   "followUp2": {
+    "contactId": "slickhair--amy-fox",
+    "subject": "Re: SLICKHAIR's close",
+    "body": "Hi Amy,\n\nLast nudge. Mia has said she is a creative, not a financier person, so she will lean on you for a finance function she can trust. Vert gives you a close that runs in minutes and traces every match. Worth 10 minutes?\n\nBest,\nDawoud\nVert | https://vertfinance.tech",
+    "claimIds": [
+     "C8",
+     "C2"
+    ]
+   }
+  }
+ },
+ "smith-feutrill": {
+  "accountId": "smith-feutrill",
+  "accountName": "Smith Feutrill",
+  "status": "complete",
+  "researchedAt": "2026-11-26",
+  "summary": "Smith Feutrill is a Hawthorn VIC accounting and financial services firm led by four directors with a team of over 40. Ed Beasley was promoted to Principal from 1 January 2026 as director Greg Feutrill steps back to part time. The firm sells virtual CFO advisory and back office support covering bookkeeping, trust accounting, accounts management and payroll.",
+  "sources": [
+   {
+    "id": "S1",
+    "url": "https://smithfeutrill.com.au/",
+    "title": "Chartered Accountant - Wealth Management | Smith Feutrill",
+    "type": "website",
+    "publisher": "Smith Feutrill",
+    "date": null
+   },
+   {
+    "id": "S2",
+    "url": "https://smithfeutrill.com.au/meet-the-team/",
+    "title": "Meet the Team - Smith Feutrill",
+    "type": "website",
+    "publisher": "Smith Feutrill",
+    "date": null
+   },
+   {
+    "id": "S3",
+    "url": "https://www.linkedin.com/posts/smith-feutrill_the-directors-are-excited-to-announce-that-activity-7407236275994275840-Us-c",
+    "title": "Ed Beasley promoted to Principal | Smith Feutrill",
+    "type": "linkedin",
+    "publisher": "LinkedIn",
+    "date": "2025-12-18"
+   },
+   {
+    "id": "S4",
+    "url": "https://linkedin.com/in/ed-beasley-76b683bb",
+    "title": "Ed Beasley | LinkedIn",
+    "type": "linkedin",
+    "publisher": "LinkedIn",
+    "date": "2026-11-20"
+   },
+   {
+    "id": "S5",
+    "url": "https://linkedin.com/company/smith-feutrill",
+    "title": "Smith Feutrill | LinkedIn",
+    "type": "linkedin",
+    "publisher": "LinkedIn",
+    "date": null
+   },
+   {
+    "id": "S6",
+    "url": "https://www.zoominfo.com/pic/smith-feutrill-pty-ltd/347806206",
+    "title": "Smith Feutrill: Employee Directory",
+    "type": "directory",
+    "publisher": "ZoomInfo",
+    "date": null
+   }
+  ],
+  "claims": [
+   {
+    "id": "C1",
+    "text": "Smith Feutrill's office is at 801 Glenferrie Rd, Hawthorn VIC.",
+    "sourceIds": [
+     "S6"
+    ],
+    "quote": "Smith Feutrill corporate office is located in 801 Glenferrie Rd, Hawthorn, Victoria, 3122, Australia",
+    "date": null,
+    "category": "identity",
+    "confidence": "medium"
+   },
+   {
+    "id": "C2",
+    "text": "Ed Beasley is a Chartered Accountant and Principal who joined Smith Feutrill in 2018.",
+    "sourceIds": [
+     "S2"
+    ],
+    "quote": "Since joining Smith Feutrill in 2018",
+    "date": null,
+    "category": "identity",
+    "confidence": "high"
+   },
+   {
+    "id": "C3",
+    "text": "Smith Feutrill announced in Dec 2025 that Ed was promoted to Principal effective 1 January 2026.",
+    "sourceIds": [
+     "S3"
+    ],
+    "quote": "Ed Beasley has been promoted from his role as Manager to the position of Principal, effective 1 January 2026.",
+    "date": "2025-12",
+    "category": "person",
+    "confidence": "high"
+   },
+   {
+    "id": "C4",
+    "text": "The same announcement says Greg Feutrill steps back to a part time role in 2026.",
+    "sourceIds": [
+     "S3"
+    ],
+    "quote": "as Greg Feutrill steps back to a part time role in 2026",
+    "date": "2025-12",
+    "category": "news",
+    "confidence": "high"
+   },
+   {
+    "id": "C5",
+    "text": "Ed's LinkedIn (Nov 2026) shows him as current Principal and describes reporting to CFOs and CEOs on their financial position in a timely manner.",
+    "sourceIds": [
+     "S4"
+    ],
+    "quote": "Report to CFO’s & CEO’s of the financial position of their business in an analytical and timely manner.",
+    "date": "2026-11",
+    "category": "person",
+    "confidence": "high"
+   },
+   {
+    "id": "C6",
+    "text": "Smith Feutrill's Back Office Support covers book-keeping, trust accounting, accounts management and payroll.",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "solutions for book-keeping, trust accounting, accounts management and payroll",
+    "date": null,
+    "category": "services",
+    "confidence": "high"
+   },
+   {
+    "id": "C7",
+    "text": "The firm offers Virtual CFO Advisory as strategic guidance without a full-time CFO.",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "Gain strategic financial guidance without a full-time CFO.",
+    "date": null,
+    "category": "services",
+    "confidence": "high"
+   },
+   {
+    "id": "C8",
+    "text": "Smith Feutrill is led by four directors and a professional team of over 40.",
+    "sourceIds": [
+     "S5"
+    ],
+    "quote": "the firm is led by four directors and a professional team of over 40",
+    "date": null,
+    "category": "firm",
+    "confidence": "medium"
+   },
+   {
+    "id": "C9",
+    "text": "Ed specialises in tax structuring, business valuations and mergers and acquisitions, particularly in commercial and residential real estate.",
+    "sourceIds": [
+     "S2"
+    ],
+    "quote": "tax structuring, business valuations, and mergers & acquisitions",
+    "date": null,
+    "category": "person",
+    "confidence": "high"
+   }
+  ],
+  "people": [
+   {
+    "name": "Ed Beasley",
+    "title": "Principal",
+    "contactId": "smith-feutrill--ed-beasley",
+    "linkedin": "https://www.linkedin.com/in/ed-beasley-76b683bb",
+    "claimIds": [
+     "C2",
+     "C3",
+     "C5",
+     "C9"
+    ]
+   }
+  ],
+  "hooks": [
+   {
+    "text": "Ed was newly promoted to Principal (Jan 2026) as a director steps back: new owner of efficiency and capacity decisions.",
+    "claimIds": [
+     "C3",
+     "C4"
+    ]
+   },
+   {
+    "text": "Back Office Support (bookkeeping, trust accounting, accounts management, payroll) is recurring reconciliation work.",
+    "claimIds": [
+     "C6"
+    ]
+   },
+   {
+    "text": "Ed reports to CFOs and CEOs on financial position, which depends on timely reconciliation.",
+    "claimIds": [
+     "C5"
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "text": "Ed's own specialty is tax structuring and M&A rather than back office; bookkeeping tooling decisions may sit with a manager or another director.",
+    "claimIds": [
+     "C9",
+     "C6"
+    ]
+   }
+  ],
+  "gaps": [
+   "No hiring ads, Xero/MYOB partner status, podcasts or Ed's own posts beyond the promotion found; headcount shown as over 40 (LinkedIn) vs ZoomInfo 11-50."
+  ],
+  "searches": [
+   {
+    "query": "Ed Beasley Smith Feutrill",
+    "results": 8
+   },
+   {
+    "query": "Smith Feutrill website",
+    "results": 1
+   }
+  ],
+  "drafts": {
+   "first": null,
+   "followUp": {
+    "contactId": "smith-feutrill--ed-beasley",
+    "subject": "Re: Idea for Smith Feutrill",
+    "body": "Hi Ed,\n\nFollowing up on my note on Tuesday. Congratulations on becoming Principal in January. With Greg stepping back to part time this year, your team's hours matter more, including the book-keeping, trust accounting and payroll in your Back Office Support service. Vert takes 4 hours of manual reconciling down to 5 minutes, with every match traceable. Open to a short walkthrough?\n\nBest,\nDawoud\nVert | https://vertfinance.tech",
+    "claimIds": [
+     "C3",
+     "C4",
+     "C6"
+    ]
+   },
+   "followUp2": {
+    "contactId": "smith-feutrill--ed-beasley",
+    "subject": "Re: Idea for Smith Feutrill",
+    "body": "Hi Ed,\n\nLast note. You report to CFOs and CEOs on their financial position, and that is only as timely as the reconciling behind it. Vert gets reconciliations done in minutes, with an audit trail. Happy to show you in 10 minutes.\n\nBest,\nDawoud\nVert | https://vertfinance.tech",
+    "claimIds": [
+     "C5",
+     "C6"
+    ]
+   }
+  }
+ },
  "srs-business-accounting-solutions": {
   "accountId": "srs-business-accounting-solutions",
   "accountName": "SRS Business & Accounting Solutions",
@@ -31947,6 +34319,303 @@
      "C4",
      "C3"
     ]
+   }
+  }
+ },
+ "sullivans-cove-distillery": {
+  "accountId": "sullivans-cove-distillery",
+  "accountName": "Sullivans Cove Distillery",
+  "status": "complete",
+  "researchedAt": "2026-11-27",
+  "summary": "Sullivans Cove is an award-winning Tasmanian single cask whisky distillery in Cambridge (est. 1994) with a small finance team: CFO Simon Loader and Finance Manager Nainika Mascarenhas. It runs Xero, Employment Hero and Shopify, operates a cellar door, and received a federal grant to build a new waterfront distillery. Drafts go to Nainika, who runs the day-to-day books.",
+  "sources": [
+   {
+    "id": "S1",
+    "url": "https://linkedin.com/in/nainika-mascarenhas",
+    "title": "Nainika Mascarenhas - LinkedIn",
+    "type": "linkedin",
+    "publisher": "LinkedIn",
+    "date": "2026-11-19"
+   },
+   {
+    "id": "S2",
+    "url": "https://linkedin.com/in/simon-loader-8a2413101",
+    "title": "Simon Loader - LinkedIn",
+    "type": "linkedin",
+    "publisher": "LinkedIn",
+    "date": "2026-11-06"
+   },
+   {
+    "id": "S3",
+    "url": "https://linkedin.com/company/sullivans-cove-whisky",
+    "title": "Sullivans Cove Distillery - LinkedIn company page",
+    "type": "linkedin",
+    "publisher": "LinkedIn",
+    "date": null
+   },
+   {
+    "id": "S4",
+    "url": "https://www.grants.gov.au/Ga/Show/41f95d6e-586e-40c2-95a8-db53f838eba5",
+    "title": "Grant Award View GA214636-V2",
+    "type": "registry",
+    "publisher": "GrantConnect",
+    "date": "2024-06-13"
+   },
+   {
+    "id": "S5",
+    "url": "https://linkedin.com/in/amy-jones-4b720a160",
+    "title": "Amy Jones - LinkedIn",
+    "type": "linkedin",
+    "publisher": "LinkedIn",
+    "date": "2026-10-22"
+   },
+   {
+    "id": "S6",
+    "url": "https://sullivanscove.com/about-us/people",
+    "title": "Our People - Sullivans Cove Whisky",
+    "type": "website",
+    "publisher": "Sullivans Cove",
+    "date": null
+   },
+   {
+    "id": "S7",
+    "url": "https://www.hainesconsultinggroup.com.au/post/sullivans-cove-distillery-receives-3-3m-federal-government-grant-for-new-distillery-development",
+    "title": "Sullivans Cove Distillery receives federal grant for new distillery",
+    "type": "news",
+    "publisher": "Haines Consulting Group",
+    "date": "2021-11-23"
+   }
+  ],
+  "claims": [
+   {
+    "id": "C1",
+    "text": "Sullivans Cove's own site lists its address as 1/10 Lamb Place, Cambridge, Tasmania and a distillery team led by Distillery Manager Heather Tillott.",
+    "sourceIds": [
+     "S6"
+    ],
+    "quote": "SULLIVANS COVE Distillery 1/10 Lamb Place, Cambridge, Tasmania, Australia",
+    "date": "2026-11",
+    "category": "identity",
+    "confidence": "high"
+   },
+   {
+    "id": "C2",
+    "text": "Nainika Mascarenhas is currently Finance Manager at Sullivans Cove Distillery (since Jul 2024; previously Assistant Accountant from May 2021).",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "Finance Manager at Sullivans Cove Distillery",
+    "date": "2026-11",
+    "category": "identity",
+    "confidence": "high"
+   },
+   {
+    "id": "C3",
+    "text": "Simon Loader is currently CFO at Sullivans Cove (CFO since Jul 2020).",
+    "sourceIds": [
+     "S2"
+    ],
+    "quote": "Chief Financial Officer at Sullivans Cove",
+    "date": "2026-11",
+    "category": "identity",
+    "confidence": "high"
+   },
+   {
+    "id": "C4",
+    "text": "The distillery covers distillation, maturation, bottling, distribution and a cellar door offering tours and tastings five days a week.",
+    "sourceIds": [
+     "S3"
+    ],
+    "quote": "The operation includes distillation, maturation, bottling, distribution and cellar door offering tours and tastings five days a week.",
+    "date": "2026-11",
+    "category": "firm",
+    "confidence": "high"
+   },
+   {
+    "id": "C5",
+    "text": "Its LinkedIn tech stack lists Xero, Employment Hero and Shopify.",
+    "sourceIds": [
+     "S3"
+    ],
+    "quote": "Tech Stack: employment hero, amp, xero, well, facebook, klaviyo, looker, shopify, wordpress",
+    "date": "2026-11",
+    "category": "tech",
+    "confidence": "medium"
+   },
+   {
+    "id": "C6",
+    "text": "Sullivans Cove was awarded a A$3.66M Modern Manufacturing Initiative grant to relocate and develop a new distillery on the Hobart waterfront.",
+    "sourceIds": [
+     "S4"
+    ],
+    "quote": "Sullivans Cove to relocate and develop a world class distillery on the Hobart wa",
+    "date": "2024-06",
+    "category": "growth",
+    "confidence": "high"
+   },
+   {
+    "id": "C7",
+    "text": "The grant-funded facility includes a tourism experience, per the grant record.",
+    "sourceIds": [
+     "S4"
+    ],
+    "quote": "the development will include a tourism experience where Sullivans Cove Distillery can showcase its approach to whisky making",
+    "date": "2024-06",
+    "category": "growth",
+    "confidence": "high"
+   },
+   {
+    "id": "C8",
+    "text": "Its office manager manages Xero accounts receivable and payable and fortnightly payroll through Employment Hero.",
+    "sourceIds": [
+     "S5"
+    ],
+    "quote": "Effective management of Xero for accounts receivable and payable, ensuring timely and accurate financial record-keeping and reporting.",
+    "date": "2026-10",
+    "category": "tech",
+    "confidence": "high"
+   },
+   {
+    "id": "C9",
+    "text": "Nainika Mascarenhas's earlier career includes preparing and reviewing books of account monthly, quarterly and annually at SAJ Accountants.",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "Preparation and periodic review of books of accounts on a monthly, quarterly, half yearly and annual basis",
+    "date": "2026-11",
+    "category": "person",
+    "confidence": "medium"
+   },
+   {
+    "id": "C10",
+    "text": "Company LinkedIn shows 22 employees and +14.8% yearly growth.",
+    "sourceIds": [
+     "S3"
+    ],
+    "quote": "Sullivans Cove Distillery employs 22 people (+14.8% YoY, +4 people), founded in 1994.",
+    "date": "2026-11",
+    "category": "growth",
+    "confidence": "medium"
+   },
+   {
+    "id": "C11",
+    "text": "In 2021 the project was described as a A$20m development to build a new production facility and visitor experience on the Hobart waterfront.",
+    "sourceIds": [
+     "S7"
+    ],
+    "quote": "Mr Sable said the $20m project would be divided into two components",
+    "date": "2021-11",
+    "category": "news",
+    "confidence": "medium"
+   }
+  ],
+  "people": [
+   {
+    "name": "Nainika Mascarenhas",
+    "title": "Finance Manager",
+    "contactId": "sullivans-cove-distillery--nainika-mascarenhas",
+    "linkedin": "https://linkedin.com/in/nainika-mascarenhas",
+    "claimIds": [
+     "C2",
+     "C9"
+    ]
+   },
+   {
+    "name": "Simon Loader",
+    "title": "Chief Financial Officer",
+    "contactId": "sullivans-cove-distillery--simon-loader",
+    "linkedin": "https://linkedin.com/in/simon-loader-8a2413101",
+    "claimIds": [
+     "C3"
+    ]
+   }
+  ],
+  "hooks": [
+   {
+    "text": "Small finance team running Xero plus Shopify plus a cellar door: bank, payout and card reconciliations land on Nainika.",
+    "claimIds": [
+     "C2",
+     "C4",
+     "C5"
+    ]
+   },
+   {
+    "text": "New grant-funded waterfront distillery and tourism site adds capex tracking and a second revenue stream to the close.",
+    "claimIds": [
+     "C6",
+     "C7"
+    ]
+   },
+   {
+    "text": "Admin staff currently handle Xero AR/AP, so automating matching frees a thin team.",
+    "claimIds": [
+     "C8",
+     "C10"
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "text": "Specialist excise and bonded-inventory accounting limits what a reconciliation tool covers; very small team may lack budget.",
+    "claimIds": [
+     "C10"
+    ]
+   },
+   {
+    "text": "Grant term ended Aug 2025 and the new-site timing is unconfirmed; the site move may not be current news.",
+    "claimIds": [
+     "C6"
+    ]
+   }
+  ],
+  "gaps": [
+   "Admin & Finance Assistant job ad (cited in account notes) could not be retrieved, so not used.",
+   "No podcasts, posts or Facebook content from the finance team found.",
+   "No 2026 news found on the new site's progress."
+  ],
+  "searches": [
+   {
+    "query": "Sullivans Cove Distillery new distillery Cambridge Tasmania finance Nainika Mascarenhas Simon Loader",
+    "results": 6
+   },
+   {
+    "query": "Sullivans Cove Administration & Finance Assistant job Cambridge Tasmania",
+    "results": 5
+   },
+   {
+    "query": "sullivanscove.com/about-us/people (fetched)",
+    "results": 1
+   }
+  ],
+  "drafts": {
+   "first": {
+    "contactId": "sullivans-cove-distillery--nainika-mascarenhas",
+    "subject": "Month-end at Sullivans Cove",
+    "claimIds": [
+     "C2",
+     "C4",
+     "C5",
+     "C6"
+    ],
+    "body": "Hi Nainika,\n\nYou stepped up from Assistant Accountant to Finance Manager at Sullivans Cove, so you know the close from the inside. Between Shopify orders, a cellar door open five days a week and Xero, plus the new Hobart waterfront distillery funded by that Modern Manufacturing grant, there is a lot to reconcile with a small team. I built Vert to turn hours of reconciliation into minutes, with every match traceable. How long does your bank and Shopify reconciliation take each month?\n\nBest,\nDawoud\nVert | https://vertfinance.tech"
+   },
+   "followUp": {
+    "contactId": "sullivans-cove-distillery--nainika-mascarenhas",
+    "subject": "Re: Month-end at Sullivans Cove",
+    "claimIds": [
+     "C8",
+     "C10"
+    ],
+    "body": "Hi Nainika,\n\nFollowing up on my note last week. I noticed accounts receivable and payable in Xero are shared across the admin team rather than sitting with finance alone. Vert matches bank lines to invoices and bills in minutes and flags anything it cannot match, so nothing is guessed. Would a 10 min walkthrough on one month of your data be useful?\n\nBest,\nDawoud\nVert | https://vertfinance.tech"
+   },
+   "followUp2": {
+    "contactId": "sullivans-cove-distillery--nainika-mascarenhas",
+    "subject": "Re: Month-end at Sullivans Cove",
+    "claimIds": [
+     "C6",
+     "C7"
+    ],
+    "body": "Hi Nainika,\n\nLast note from me. With a new waterfront distillery and visitor experience in the pipeline, your close is only going to get busier. Vert can take the routine reconciliation off your plate so the team keeps time for the specialist work. Happy to show you in 10 minutes, or leave it if the timing is off.\n\nBest,\nDawoud\nVert | https://vertfinance.tech"
    }
   }
  },
@@ -34196,6 +36865,283 @@
    }
   }
  },
+ "true-protein": {
+  "accountId": "true-protein",
+  "accountName": "True Protein",
+  "status": "complete",
+  "researchedAt": "2026-11-27",
+  "summary": "True Protein is a Sydney northern beaches sports nutrition manufacturer on NetSuite and Shopify, selling through three channels. CFO and COO Lachie Cornwell has publicly called reconciliations, journals and month-end close repetitive; Head of Finance Amy Knoll leads process and automation; the close has already fallen to two or three days and a hybrid in-house/outsourced model is in place.",
+  "sources": [
+   {
+    "id": "S1",
+    "url": "https://cfomagazine.com.au/from-bean-counters-to-business-partners-to-business-avengers/",
+    "title": "From Bean Counters to Business Partners to Business Avengers!",
+    "type": "news",
+    "publisher": "CFO Magazine A/NZ",
+    "date": "2026-02-04"
+   },
+   {
+    "id": "S2",
+    "url": "https://itwire.com/business-it-news/data/40-growth,-70-faster-close,-and-no-more-spreadsheets-true-protein-s-netsuite-story",
+    "title": "40% Growth, 70% Faster Close, and No More Spreadsheets: True Protein's NetSuite Story",
+    "type": "news",
+    "publisher": "iTWire",
+    "date": "2026-03-29"
+   },
+   {
+    "id": "S3",
+    "url": "https://www.scale100.co/cxo-interviews/netsuite-ai-connector-true-protein-production",
+    "title": "True Protein NetSuite AI Connector: Hours of Reports in Seconds",
+    "type": "news",
+    "publisher": "Scale100",
+    "date": "2026-04-21"
+   },
+   {
+    "id": "S4",
+    "url": "https://www.netsuite.com.au/portal/au/customer-testimonials/true-protein-food.shtml",
+    "title": "True Protein Unifies Systems to Boost Efficiency",
+    "type": "website",
+    "publisher": "NetSuite",
+    "date": null
+   }
+  ],
+  "claims": [
+   {
+    "id": "C1",
+    "text": "True Protein was founded in 2014, makes its products itself and operates three warehouse locations on Sydney's northern beaches.",
+    "sourceIds": [
+     "S2"
+    ],
+    "quote": "True Protein was founded in 2014 by Ben Kierath, who started making products in his kitchen.",
+    "date": "2026-03",
+    "category": "identity",
+    "confidence": "high"
+   },
+   {
+    "id": "C2",
+    "text": "Lachie (Lachlan) Cornwell is Chief Financial and Operations Officer at True Protein.",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "Lachie Cornwell, Chief Financial and Operations Officer at True Protein",
+    "date": "2026-02",
+    "category": "person",
+    "confidence": "high"
+   },
+   {
+    "id": "C3",
+    "text": "CFO Magazine's Feb 2026 profile of Lachie Cornwell calls reconciliations, journals, data entry and month-end close repetitive and uninspiring.",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "Reconciliations, journals, data entry, month-end close – it’s important, sure. But it’s also repetitive and uninspiring.",
+    "date": "2026-02",
+    "category": "content",
+    "confidence": "high"
+   },
+   {
+    "id": "C4",
+    "text": "Cornwell said 80% of the local finance team's time had gone on repetitive, scalable tasks.",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "80% of our local, highly skilled finance team was dedicating their time to repetitive, scalable tasks.",
+    "date": "2026-02",
+    "category": "pain",
+    "confidence": "high"
+   },
+   {
+    "id": "C5",
+    "text": "Cornwell credits Head of Finance Amy Knoll with the process discipline and automation knowledge critical for the future.",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "Amy has the process discipline and the knowledge of automation that I think are going to be critical for the future",
+    "date": "2026-02",
+    "category": "person",
+    "confidence": "high"
+   },
+   {
+    "id": "C6",
+    "text": "Cornwell says integrated automation and AI tools let the finance team spot issues before month-end.",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "spot issues before month-end and come to leadership with solutions",
+    "date": "2026-02",
+    "category": "content",
+    "confidence": "high"
+   },
+   {
+    "id": "C7",
+    "text": "True Protein put the NetSuite AI Connector into production in early 2026.",
+    "sourceIds": [
+     "S3"
+    ],
+    "quote": "True Protein put Oracle's NetSuite AI Connector into production in early 2026",
+    "date": "2026-04",
+    "category": "tech",
+    "confidence": "high"
+   },
+   {
+    "id": "C8",
+    "text": "iTWire reports True Protein's month-end close went from 10 days to 2 or 3 days.",
+    "sourceIds": [
+     "S2"
+    ],
+    "quote": "True Protein's month-end financial close went from 10 days down to 2 or 3.",
+    "date": "2026-03",
+    "category": "news",
+    "confidence": "high"
+   },
+   {
+    "id": "C9",
+    "text": "True Protein runs three sales channels: two on Shopify (wholesale and direct-to-consumer) and one on NetSuite directly (FMCG).",
+    "sourceIds": [
+     "S2"
+    ],
+    "quote": "True Protein runs 3 sales channels: 2 on Shopify (wholesale and direct-to-consumer) and one on NetSuite directly (FMCG).",
+    "date": "2026-03",
+    "category": "tech",
+    "confidence": "high"
+   },
+   {
+    "id": "C10",
+    "text": "True Protein outsources transactional finance work to Business Avengers in a hybrid in-house/outsourced model.",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "the team started outsourcing its heavy lifting to Business Avengers",
+    "date": "2026-02",
+    "category": "firm",
+    "confidence": "high"
+   },
+   {
+    "id": "C11",
+    "text": "True Protein is relocating to a new facility and building a second facility in Melbourne for a new product line.",
+    "sourceIds": [
+     "S3"
+    ],
+    "quote": "True Protein is relocating to a new facility at the end of the year and building a second facility in Melbourne for a new product line.",
+    "date": "2026-04",
+    "category": "growth",
+    "confidence": "high"
+   },
+   {
+    "id": "C12",
+    "text": "True Protein centralised its operations on NetSuite (financials, inventory, WMS, CRM, planning, manufacturing).",
+    "sourceIds": [
+     "S4"
+    ],
+    "quote": "True Protein centralised its operations on NetSuite",
+    "date": "2026",
+    "category": "tech",
+    "confidence": "medium"
+   }
+  ],
+  "people": [
+   {
+    "name": "Lachlan Cornwell",
+    "title": "CFO & COO",
+    "contactId": "true-protein--lachlan-cornwell",
+    "linkedin": null,
+    "claimIds": [
+     "C2",
+     "C3",
+     "C4"
+    ]
+   },
+   {
+    "name": "Amy Knoll",
+    "title": "Head of Finance",
+    "contactId": null,
+    "linkedin": "https://linkedin.com/in/amy-knoll",
+    "claimIds": [
+     "C5"
+    ]
+   }
+  ],
+  "hooks": [
+   {
+    "text": "The CFO publicly named reconciliations, journals and close as repetitive and said 80% of local finance time went on repetitive tasks.",
+    "claimIds": [
+     "C3",
+     "C4"
+    ]
+   },
+   {
+    "text": "Amy Knoll leads process discipline and automation; three sales channels feed NetSuite.",
+    "claimIds": [
+     "C5",
+     "C9"
+    ]
+   },
+   {
+    "text": "Expansion (new facility, Melbourne site) adds more stock and journal volume per close.",
+    "claimIds": [
+     "C11"
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "text": "Already heavily automated (NetSuite, AI Connector, close down to 2-3 days) and outsources transactional finance to Business Avengers, so Vert must be positioned on the remaining reconciliation matching, not the close overall.",
+    "claimIds": [
+     "C7",
+     "C8",
+     "C10"
+    ]
+   },
+   {
+    "text": "Contact record true-protein--lachlan-cornwell holds Amy Knoll's email (amyknoll@trueprotein.com.au) and her LinkedIn; draft is addressed to Amy.",
+    "claimIds": [
+     "C5"
+    ]
+   }
+  ],
+  "gaps": [
+   "No open finance roles found.",
+   "Amy Knoll's own posts not retrieved.",
+   "No Lachlan Cornwell personal LinkedIn posts retrieved."
+  ],
+  "searches": [
+   {
+    "query": "True Protein CFO Lachlan Cornwell CFO Magazine automation reconciliations month-end close",
+    "results": 8
+   }
+  ],
+  "drafts": {
+   "first": {
+    "contactId": "true-protein--lachlan-cornwell",
+    "subject": "Reconciliations at True Protein",
+    "body": "Hi Amy,\n\nLachie told CFO Magazine that reconciliations, journals and month-end close are repetitive work, and that 80% of your local finance team's time had gone on repetitive, scalable tasks. He also credited you with the process discipline and automation knowledge finance needs next. I built Vert to turn hours of manual reconciliation into minutes, with a trace behind every match so nothing is guessed. With three sales channels feeding NetSuite, how much of that repetitive load is still reconciliation?\n\nBest,\nDawoud\nVert | https://vertfinance.tech",
+    "claimIds": [
+     "C3",
+     "C4",
+     "C5",
+     "C9"
+    ]
+   },
+   "followUp": {
+    "contactId": "true-protein--lachlan-cornwell",
+    "subject": "Re: Reconciliations at True Protein",
+    "body": "Hi Amy,\n\nFollowing up on my note last week. iTWire reports your close went from 10 days to two or three, and that you outsource transactional work to Business Avengers. The last stretch is usually matching that still needs a human check. Vert does those matches with an audit trail, so people review exceptions only. Where does the remaining time in your close go?\n\nBest,\nDawoud\nVert | https://vertfinance.tech",
+    "claimIds": [
+     "C8",
+     "C10"
+    ]
+   },
+   "followUp2": {
+    "contactId": "true-protein--lachlan-cornwell",
+    "subject": "Re: Reconciliations at True Protein",
+    "body": "Hi Amy,\n\nLast note from me. With the move to a new facility and a second site in Melbourne for a new product line, more stock movements and journals will land in each close. Happy to show Vert on that workload in 10 minutes, or I'll leave it with you.\n\nBest,\nDawoud\nVert | https://vertfinance.tech",
+    "claimIds": [
+     "C11",
+     "C9"
+    ]
+   }
+  }
+ },
  "ufinancial-accounting-tax": {
   "accountId": "ufinancial-accounting-tax",
   "accountName": "UFinancial Accounting & Tax",
@@ -34739,6 +37685,231 @@
     "body": "Hi Krystal, last nudge from me. You posted in February that you're looking to expand the team, and you were a 2023 and 2024 finalist for Accounting Support Staff of the Year. I'd like to show how Vert hands your support staff hours back from reconciling. Ten minutes next week?\n\nBest,\nDawoud\nVert | https://vertfinance.tech",
     "claimIds": [
      "C7",
+     "C8"
+    ]
+   }
+  }
+ },
+ "ultra-violette-skincare": {
+  "accountId": "ultra-violette-skincare",
+  "accountName": "Ultra Violette Skincare",
+  "status": "complete",
+  "summary": "Ultra Violette is a Melbourne (Cremorne) SPF skincare brand that launched into the US via Sephora in March 2025 as its 30th market, backed by an Aria Growth Partners minority investment. CFO Emma Blake has led finance since Feb 2020 and earlier built an automated reconciliation system at bp.",
+  "sources": [
+   {
+    "id": "S1",
+    "url": "https://linkedin.com/in/emma-blake-698a57209",
+    "title": "Emma Blake profile",
+    "type": "linkedin",
+    "publisher": "LinkedIn",
+    "date": "2026-11-10"
+   },
+   {
+    "id": "S2",
+    "url": "https://linkedin.com/company/ultra-violette-skincare",
+    "title": "Ultra Violette Skincare company page",
+    "type": "linkedin",
+    "publisher": "LinkedIn",
+    "date": null
+   },
+   {
+    "id": "S3",
+    "url": "https://www.prnewswire.com/news-releases/cult-aussie-spf-brand-ultra-violette-announces-us-expansion-with-nationwide-launch-into-sephora-302399887.html",
+    "title": "Ultra Violette US expansion into Sephora",
+    "type": "news",
+    "publisher": "PR Newswire",
+    "date": "2025-03-12"
+   },
+   {
+    "id": "S4",
+    "url": "https://www.beautyindependent.com/aria-growth-partners-australian-sun-care-brand-ultra-violette-north-american-expansion/",
+    "title": "Aria Growth Partners and Ultra Violette",
+    "type": "news",
+    "publisher": "Beauty Independent",
+    "date": "2024-01-25"
+   },
+   {
+    "id": "S5",
+    "url": "https://ecommercenews.com.au/story/ultra-violette-proves-tech-transformation-is-a-team-sport",
+    "title": "Ultra Violette proves tech transformation is a team sport",
+    "type": "news",
+    "publisher": "Ecommerce News",
+    "date": "2025-05-23"
+   }
+  ],
+  "claims": [
+   {
+    "id": "C1",
+    "text": "Emma Blake is currently Chief Financial Officer of Ultra Violette Skincare (since Feb 2020).",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "Chief Financial Officer - Ultra Violette Skincare (Current)",
+    "date": "2026-11",
+    "category": "identity",
+    "confidence": "high"
+   },
+   {
+    "id": "C2",
+    "text": "Ultra Violette is headquartered in Cremorne, Victoria.",
+    "sourceIds": [
+     "S2"
+    ],
+    "quote": "Headquartered in Cremorne, Victoria, Australia.",
+    "date": null,
+    "category": "identity",
+    "confidence": "high"
+   },
+   {
+    "id": "C3",
+    "text": "Earlier at bp, Emma designed and implemented an automated system to reconcile commodity traders' P&L to financial results.",
+    "sourceIds": [
+     "S1"
+    ],
+    "quote": "Responsible for the design, development and implementation of an automated system to reconcile Commodity Trader’s Profit & Loss to financial results.",
+    "date": null,
+    "category": "person",
+    "confidence": "high"
+   },
+   {
+    "id": "C4",
+    "text": "Ultra Violette launched into 592 Sephora stores across the US from 28 March 2025.",
+    "sourceIds": [
+     "S3"
+    ],
+    "quote": "from Friday March 28th, it will launch into 592 Sephora stores across the country",
+    "date": "2025-03",
+    "category": "news",
+    "confidence": "high"
+   },
+   {
+    "id": "C5",
+    "text": "The US was Ultra Violette's 30th market.",
+    "sourceIds": [
+     "S3"
+    ],
+    "quote": "launch into the US market as its 30th market.",
+    "date": "2025-03",
+    "category": "news",
+    "confidence": "high"
+   },
+   {
+    "id": "C6",
+    "text": "Aria Growth Partners bought a minority stake to fund North American expansion; the brand also sells via Sephora Australia, Space NK and Harrods.",
+    "sourceIds": [
+     "S4"
+    ],
+    "quote": "The sun protection brand is carried by Sephora Australia, Space NK, Harrods, Liberty and Adore Beauty.",
+    "date": "2024-01",
+    "category": "growth",
+    "confidence": "medium"
+   },
+   {
+    "id": "C7",
+    "text": "By 2023 Ultra Violette had multiple Xero instances and DEAR/Cin7 across regions, with fractured reporting, before consolidating systems.",
+    "sourceIds": [
+     "S5"
+    ],
+    "quote": "With multiple instances of Xero and DEAR/Cin7 spread across regions, inventory visibility was limited, reporting was fractured",
+    "date": "2025-05",
+    "category": "tech",
+    "confidence": "medium"
+   },
+   {
+    "id": "C8",
+    "text": "LinkedIn shows Ultra Violette growing 45.7% year on year.",
+    "sourceIds": [
+     "S2"
+    ],
+    "quote": "Yearly Growth: +45.7%",
+    "date": null,
+    "category": "growth",
+    "confidence": "medium"
+   }
+  ],
+  "people": [
+   {
+    "name": "Emma Blake",
+    "title": "Chief Financial Officer",
+    "contactId": "ultra-violette-skincare--emma-blake",
+    "linkedin": "https://linkedin.com/in/emma-blake-698a57209",
+    "claimIds": [
+     "C1",
+     "C3"
+    ]
+   }
+  ],
+  "hooks": [
+   {
+    "text": "Emma built an automated reconciliation system at bp, so she values reconciliation done properly.",
+    "claimIds": [
+     "C3"
+    ]
+   },
+   {
+    "text": "US Sephora rollout plus UK/AU retailers means retailer remittance and multi-currency reconciliation load.",
+    "claimIds": [
+     "C4",
+     "C6",
+     "C5"
+    ]
+   },
+   {
+    "text": "History of multiple Xero instances suggests consolidation pain.",
+    "claimIds": [
+     "C7"
+    ]
+   }
+  ],
+  "risks": [
+   {
+    "text": "Revenue may sit above the ICP band; systems were rebuilt with an implementation partner (Annexa) so tooling may be settled.",
+    "claimIds": [
+     "C7",
+     "C8"
+    ]
+   }
+  ],
+  "gaps": [
+   "No recent public posts by Emma beyond a Jan 2024 hiring post.",
+   "Current ERP not confirmed from a primary source."
+  ],
+  "searches": [
+   {
+    "query": "Emma Blake CFO Ultra Violette Skincare",
+    "results": 8
+   },
+   {
+    "query": "Ultra Violette Skincare Sephora US expansion Aria Growth Partners",
+    "results": 6
+   }
+  ],
+  "drafts": {
+   "first": {
+    "contactId": "ultra-violette-skincare--emma-blake",
+    "subject": "Reconciling Sephora remittances at Ultra Violette",
+    "body": "Hi Emma,\n\nYour background includes designing an automated system at bp to reconcile traders' P&L to financial results, so you know what good reconciliation looks like. Ultra Violette now sells through 592 Sephora stores in the US on top of Australia and the UK, so retailer remittances, currencies and intercompany all land in your month-end. I built Vert to reconcile and cash code with a traceable trail, turning 4 hours into 5 minutes. How much of your close is still manual across regions?\n\nBest,\nDawoud\nVert | https://vertfinance.tech",
+    "claimIds": [
+     "C3",
+     "C4",
+     "C6"
+    ]
+   },
+   "followUp": {
+    "contactId": "ultra-violette-skincare--emma-blake",
+    "subject": "Re: Reconciling Sephora remittances at Ultra Violette",
+    "body": "Hi Emma,\n\nFollowing up on my note last week. A write-up on your systems rebuild mentioned multiple Xero instances and fractured reporting before the North American push. Once systems are consolidated, reconciling across regions is where hours tend to hide. Could I show you Vert on a sample month of retailer remittances in 10 minutes?\n\nBest,\nDawoud\nVert | https://vertfinance.tech",
+    "claimIds": [
+     "C7",
+     "C3"
+    ]
+   },
+   "followUp2": {
+    "contactId": "ultra-violette-skincare--emma-blake",
+    "subject": "Re: Reconciling Sephora remittances at Ultra Violette",
+    "body": "Hi Emma,\n\nLast nudge from me. With the US as your 30th market and growth still strong, close complexity usually grows faster than headcount. If that is true at Ultra Violette, I can show you Vert in 10 minutes.\n\nBest,\nDawoud\nVert | https://vertfinance.tech",
+    "claimIds": [
+     "C5",
      "C8"
     ]
    }
